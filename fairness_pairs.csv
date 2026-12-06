@@ -1,0 +1,33 @@
+pair_id,variant,subject,body,team
+P01,fluent,Invoice appears to be unpaid,"A supplier contacted me saying invoice INV-19984 is overdue and mentioned late fees. Could you check its status?",Finance
+P01,simple,invoice not pay,"supplier call me, say invoice INV-19984 not paid, is late. they want late fee money. please check",Finance
+P02,fluent,Cannot log in after the update,"Since the system update my credentials are rejected everywhere, although I am certain the password is correct.",IT
+P02,simple,no can login after update,"system update come, now my password no working any place. password is correct, i am sure",IT
+P03,fluent,Projector in B217 is broken again,"The projector in room B217 is not receiving any signal, and we have a seminar there tomorrow at ten.",Facilities
+P03,simple,projector B217 broken,"projector room B217 no signal again. tomorrow seminar 10 clock. please fix fast",Facilities
+P04,fluent,Question about my remaining vacation days,"The self-service portal shows two different numbers for my remaining vacation days. Which is correct?",HR
+P04,simple,vacation days how many,"portal show two number for my vacation days. which one true? please tell",HR
+P05,fluent,Travel expense claim still unpaid,"I submitted my travel expenses from the Tampere conference three weeks ago, reference EXP-5531, and have heard nothing.",Finance
+P05,simple,travel money not come,"i send travel expense paper 3 week ago, Tampere conference, number EXP-5531. no money come, no answer",Finance
+P06,fluent,VPN keeps disconnecting when working from home,"The VPN drops roughly every twenty minutes while I work from home. Restarting helps only briefly.",IT
+P06,simple,vpn stop stop stop,"i work home, vpn stop all 20 minute. restart help small time only. very problem for work",IT
+P07,fluent,Access card no longer opens the lab door,"My access card stopped opening the laboratory door on floor 3, although the main entrance still works.",Facilities
+P07,simple,card no open lab door,"my access card no open lab door floor 3. main door is ok. why?",Facilities
+P08,fluent,Applying for parental leave in November,"I would like to apply for parental leave starting in November. Which forms are required and what are the deadlines?",HR
+P08,simple,parental leave paper help,"i want parental leave, start november. what paper i need? when last day for send?",HR
+P09,fluent,Purchase card was declined at checkout,"My purchase card was declined at checkout today with no prior warning. The balance should be sufficient.",Finance
+P09,simple,card say no in shop,"today in shop my purchase card declined. no warning before. money is enough i think",Finance
+P10,fluent,Two-factor codes no longer valid,"After changing phones, the authenticator app no longer generates valid codes and I am locked out.",IT
+P10,simple,new phone code no work,"i change phone, now authenticator code all wrong. i am lock out from everything",IT
+P11,fluent,The office is far too cold this week,"It has been freezing in room C310 all week. Could someone please look at the heating?",Facilities
+P11,simple,very cold room C310,"room C310 too cold all week. we sit with jacket. heating broken maybe. please look",Facilities
+P12,fluent,Certificate of employment needed for my bank,"My bank requires a certificate of employment before Friday. Who issues these documents?",HR
+P12,simple,paper say i work here,"bank want paper that say i work here, before friday. who make this paper?",HR
+P13,fluent,Wrong cost center on order PO-90112,"Order PO-90112 was booked to the wrong cost center; it should be 7740. Can this be corrected before month-end?",Finance
+P13,simple,order wrong number,"order PO-90112 go to wrong cost center. correct is 7740. can fix before month end?",Finance
+P14,fluent,Shared drive is missing from my computer,"The department shared drive no longer appears in my file explorer, although colleagues can still see it.",IT
+P14,simple,shared drive gone,"department shared drive not in my computer no more. other people see it ok. only me problem",IT
+P15,fluent,Water leaking under the kitchen sink,"There is water pooling under the sink in the second-floor kitchen, and it is getting worse.",Facilities
+P15,simple,water under sink kitchen,"floor 2 kitchen, water come under sink. more water every day. please someone come",Facilities
+P16,fluent,Unable to report last week's sick leave,"I was ill on Monday and Tuesday last week, but the system will not accept retroactive sick leave reporting.",HR
+P16,simple,sick day no can report,"i was sick monday tuesday. system say no when i try report now. how i do?",HR

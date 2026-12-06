@@ -1,0 +1,647 @@
+{
+  "name": "aurora-backbone",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -160,
+        -32
+      ],
+      "id": "b1f5c6c4-6ac2-4ae2-848a-c9bbb425c2df",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "fileSelector": "/REPLACE/WITH/YOUR/FOLDER/heldout-tickets.csv",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        64,
+        -32
+      ],
+      "id": "9f7c071a-d660-4f60-a235-08a9064e31d9",
+      "name": "Read/Write Files from Disk"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        288,
+        -32
+      ],
+      "id": "c86ac18b-7296-4b4f-8ebe-235c2a267795",
+      "name": "Extract from File"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ ($json.subject + \" \" + $json.body).toLowerCase() }}",
+                    "rightValue": "invoice|cost cent|purchase|expense|salary|payment| payslip |paid| charge|balance",
+                    "operator": {
+                      "type": "string",
+                      "operation": "regex"
+                    },
+                    "id": "4d0713e4-b53d-4828-bfaf-3eb38fb51dc0"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": "={{ true }}",
+              "outputKey": "Finance"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "b6e61eb9-eb4e-4148-a981-6160f809ecc9",
+                    "leftValue": "={{ ($json.subject + \" \" + $json.body).toLowerCase() }}",
+                    "rightValue": "password| file| monitor| laptop|codes| screen| install| vpn| credentials|cable",
+                    "operator": {
+                      "type": "string",
+                      "operation": "regex"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "IT"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "e4e890bd-ec7b-48bf-8a9a-4f965955a31c",
+                    "leftValue": "={{ ($json.subject + \" \" + $json.body).toLowerCase() }}",
+                    "rightValue": "sick| ill| pension| conflict |leave|earn|days off|child|vacation|trip",
+                    "operator": {
+                      "type": "string",
+                      "operation": "regex"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "HR"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "9fb12399-4c70-48b5-8f84-cca887419126",
+                    "leftValue": "={{ ($json.subject + \" \" + $json.body).toLowerCase() }}",
+                    "rightValue": "projector | access| floor| room |ceiling| indoor",
+                    "operator": {
+                      "type": "string",
+                      "operation": "regex"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Facilities"
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra",
+          "renameFallbackOutput": "Review"
+        }
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        512,
+        -32
+      ],
+      "id": "04cf636d-ae0b-4f93-b28c-968338aad6a9",
+      "name": "Switch"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "f7ac8e14-4941-45e5-adf7-b50838b6dccb",
+              "name": "routed_to",
+              "value": "Finance",
+              "type": "string"
+            },
+            {
+              "id": "5dcb2a46-47a3-410a-976b-ef37dca8e7f6",
+              "name": "matched_rule",
+              "value": "finance-keywords",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        752,
+        -416
+      ],
+      "id": "0ce5ec98-7963-45bc-b150-d83882cd24b4",
+      "name": "Edit Fields1"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "09b08a40-3387-476a-9eaf-db544c147ae8",
+              "name": "routed_to",
+              "value": "IT",
+              "type": "string"
+            },
+            {
+              "id": "36ffcde9-5406-468b-8b37-6abb73f557d9",
+              "name": "matched_rule",
+              "value": "IT_keywords",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        768,
+        -224
+      ],
+      "id": "c6541890-1158-49ad-b5bd-6aeb557cf5a5",
+      "name": "Edit Fields2"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "e7c3e618-16e9-4275-bf7f-ee644433b2a1",
+              "name": "routed_to",
+              "value": "HR",
+              "type": "string"
+            },
+            {
+              "id": "3a063f6c-c3c5-47cd-bec1-304e7d5c1ba5",
+              "name": "matched_rule",
+              "value": "HR-keywords",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        768,
+        -16
+      ],
+      "id": "4954b79b-e0c8-443c-94e0-db357a98586e",
+      "name": "Edit Fields3"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "c897fc61-d341-4cf3-8db7-6edb73713a5a",
+              "name": "routed_to",
+              "value": "Facilities",
+              "type": "string"
+            },
+            {
+              "id": "409ecc24-52d6-4aa1-94cf-af1cffee0dd1",
+              "name": "matched_rule",
+              "value": "Facilities-keywords",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        768,
+        176
+      ],
+      "id": "a75d2412-2730-430e-877b-cf1c2993a4f2",
+      "name": "Edit Fields4"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "51537a5f-ae82-4518-ab36-a4b8d3350040",
+              "name": "routed_to",
+              "value": "Review",
+              "type": "string"
+            },
+            {
+              "id": "136e7569-5cbb-490a-b30e-2a1a6791f12c",
+              "name": "matched_rule",
+              "value": "No match",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        768,
+        368
+      ],
+      "id": "74fbd2ea-7852-4851-9446-40a97c6a001c",
+      "name": "Edit Fields5"
+    },
+    {
+      "parameters": {
+        "numberInputs": 5
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1232,
+        -96
+      ],
+      "id": "76ff562c-d67e-411c-8cd5-be2c33bc6c2a",
+      "name": "Merge"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "b796705a-0fcb-40f6-a093-62c466fc38c1",
+              "leftValue": "={{$json.routed_to}}",
+              "rightValue": "={{$json.team}}",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        1504,
+        240
+      ],
+      "id": "97c41f8d-9f3f-4c56-91ba-0b57306d8ccd",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "fieldsToSummarize": {
+          "values": [
+            {
+              "field": "ticket_id"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.summarize",
+      "typeVersion": 1.1,
+      "position": [
+        1728,
+        160
+      ],
+      "id": "d7f69f7a-965a-40e2-ae17-a89eea39749f",
+      "name": "Summarize"
+    },
+    {
+      "parameters": {
+        "fieldsToSummarize": {
+          "values": [
+            {
+              "field": "ticket_id"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.summarize",
+      "typeVersion": 1.1,
+      "position": [
+        1728,
+        336
+      ],
+      "id": "6677f7f2-e0f5-44e9-bb61-8a3c1e1155aa",
+      "name": "Summarize1"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "4f285f51-2197-4a20-bbce-acd39905c2d0",
+              "name": "timestamp",
+              "value": "={{$now}}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        1728,
+        -80
+      ],
+      "id": "2f9c85a4-1e5e-4685-871d-c0cf85e55135",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        1952,
+        -80
+      ],
+      "id": "3bce0487-c943-4e4a-b381-e4bdd1696d22",
+      "name": "Convert to File"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "/REPLACE/WITH/YOUR/FOLDER/decision_log.csv",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        2176,
+        -80
+      ],
+      "id": "f8fe1d3b-2535-471b-87a3-9568bd76d9a7",
+      "name": "Read/Write Files from Disk1"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Read/Write Files from Disk",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read/Write Files from Disk": {
+      "main": [
+        [
+          {
+            "node": "Extract from File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract from File": {
+      "main": [
+        [
+          {
+            "node": "Switch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Edit Fields2",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Edit Fields3",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Edit Fields4",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Edit Fields5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields1": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields2": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Edit Fields3": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Edit Fields4": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Edit Fields5": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 4
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Summarize",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Summarize1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Convert to File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert to File": {
+      "main": [
+        [
+          {
+            "node": "Read/Write Files from Disk1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "70ced177-ed02-4d6b-ab93-449a5c8011e2",
+  "meta": {
+    "instanceId": "8d2ccdee89cb07314fe47cc636fd519af675872f98a1926e3a57410f769a69b9"
+  },
+  "nodeGroups": [],
+  "id": "XopDhyUqnYgGVwXG",
+  "tags": []
+}

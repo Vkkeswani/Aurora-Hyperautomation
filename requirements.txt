@@ -1,0 +1,8 @@
+# Everything the Week 3 scripts need beyond Python itself.
+#
+#     pip install -r requirements.txt
+#
+# On Windows, if "pip" is not found, try:  py -m pip install -r requirements.txt
+scikit-learn==1.9.1
+joblib
+requests

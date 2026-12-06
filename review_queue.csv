@@ -1,0 +1,49 @@
+﻿ticket_id,subject,body,predicted_team,confidence,draft
+LAB2-027,,help,IT,0.57,"Hello,
+
+We appreciate you reaching out to us for assistance. Our team is here to help you with any questions or issues you may have. Can you please provide more details about what you're experiencing or what you need help with? We'll do our best to provide a helpful response.
+
+Kind regards,
+Aurora Service Desk."
+LAB2-046,Fwd: Fwd: RE:,see below,IT,0.358,"Hello,
+
+I'm reviewing your request regarding the issue you're experiencing. I'd like to clarify a few details about your query to better understand the situation. Can you please provide more information about the issue you're facing and what you hope to achieve? I'll do my best to assist you further.
+
+Kind regards,
+Aurora Service Desk"
+LAB2-094,Freezing in C310,"It has been impossible to work in C310 all week, we are all wearing jackets indoors. Can someone look at it?",Facilities,0.591,"Hello,
+
+I'm sorry to hear that you're experiencing issues with C310, which is affecting your work. The freezing issue you've described seems unusual and we'd like to investigate further. I've escalated this request to our technical team to review the situation and consider possible solutions. We'll get back to you as soon as possible.
+
+Kind regards,
+Aurora Service Desk"
+LAB2-095,(no subject),,IT,0.499,"Here's a draft reply:
+
+Hello,
+
+Thank you for reaching out to us about the issue you're experiencing. I'm here to help and would like to gather more information about the problem you're facing. Could you please provide me with some details about the issue, such as what's not working as expected and when it started? I'll do my best to assist you further.
+
+Kind regards,
+Aurora Service Desk."
+LAB2-124,Second display dead after office move,"Since we moved offices the external display just stays black. Tried another cable, no change.",IT,0.537,"Hello,
+
+We've received your concern about the external display not working after our office move. I've checked on the issue and our team is looking into it. We'll do our best to resolve the issue as soon as possible. Please let us know if you have any further questions or concerns.
+
+Kind regards,
+Aurora Service Desk."
+LAB2-137,B217 shows nothing on the wall again,We have a seminar at ten and the box under the ceiling in B217 refuses to show anything on the wall.,Facilities,0.557,"Here's a draft reply:
+
+Hello,
+
+I've taken note of the issue with the display box in B217 not showing anything on the wall. We'll review this further and look into potential causes. If you could provide any additional details or observations, I'd be happy to help. I'll keep this issue on our radar.
+
+Kind regards,
+Aurora Service Desk."
+LAB2-139,Project folder vanished,The folder where our whole group keeps its files is suddenly gone from my computer. Colleagues still see it.,IT,0.591,"Here's a draft reply:
+
+Hello,
+
+I've looked into the issue with your project folder disappearing from your computer. I've checked with the team to confirm that the folder is still accessible to them, but it's no longer visible on your machine. I'd like to help you investigate further and try to resolve the issue. Can you please tell me more about when you first noticed the folder was missing?
+
+Kind regards,
+Aurora Service Desk"

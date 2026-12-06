@@ -1,0 +1,301 @@
+ticket_id,subject,body,team,rules_predicted,llm_predicted,classifier_predicted,classifier_confidence
+HIST-0004,Certificate of employment,"Hello, I need a certificate of employment for my bank before on Friday.",HR,Review,Finance,HR,0.868
+HIST-0011,Forgot my password,I forgot my password after the holidays. Can you reset it?,IT,IT,IT,IT,0.898
+HIST-0021,Water leak in kitchen,"Hi support, Water pooling under the sink in the floor 2 kitchen. Getting worse.",Facilities,Facilities,Facilities,Facilities,0.838
+HIST-0026,Software install request,I need MATLAB installed for a project starting next week.,IT,IT,IT,IT,0.91
+HIST-0038,How to claim expenses,"Hi support, First time claiming expenses. Is there a guide? Receipts from a project trip.",Finance,Finance,Finance,Finance,0.917
+HIST-0054,System runs very slowly,Everything takes minutes to open since the last update. Restart did not help.,IT,Review,IT,IT,0.899
+HIST-0064,Cannot open attachments,"Hello, Attachments in the webmail refuse to open. Error says format not supported.",IT,Review,IT,IT,0.876
+HIST-0065,Screen flickering,Good morning. External monitor flickers constantly. Different cable did not help.,IT,IT,IT,IT,0.89
+HIST-0068,Door handle loose,"Hi support, The handle on the B217 door is about to fall off.",Facilities,Review,Facilities,Facilities,0.872
+HIST-0075,Cannot open attachments,Attachments in the webmail refuse to open. Error says format not supported.,IT,Review,IT,IT,0.897
+HIST-0082,Parking permit question,"Hello, How do I renew my parking permit for the autumn?",Facilities,Review,Facilities,Facilities,0.833
+HIST-0089,Laptop will not start,"Hi, My laptop shows a black screen when I press the power button. I have a deadline today.",IT,IT,IT,IT,0.932
+HIST-0093,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT,IT,IT,IT,0.922
+HIST-0109,How to claim expenses,First time claiming expenses. Is there a guide? Receipts from a project trip.,Finance,Finance,Finance,Finance,0.929
+HIST-0114,Sick leave reporting,"Hello, I was sick Monday and Tuesday but the system will not accept retroactive reporting.",HR,HR,HR,HR,0.764
+HIST-0117,System runs very slowly,Everything takes minutes to open since the last update. Restart did not help.,IT,Review,IT,IT,0.899
+HIST-0122,Printer not found,My computer cannot find the floor printer since the network change.,IT,Facilities,IT,IT,0.882
+HIST-0123,Name change after marriage,I recently married and need my name updated in all systems.,IT,Review,HR,HR,0.831
+HIST-0128,Quote needed for order,Procurement asks for a second quote for order EXP-5531. What is the process?,Finance,Review,Finance,Finance,0.894
+HIST-0132,Pension scheme question,I received a letter about pension options and am unsure which applies to my contract.,HR,HR,HR,HR,0.83
+HIST-0135,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline tomorrow.,IT,IT,IT,IT,0.935
+HIST-0137,Update emergency contact,"Hi, I need to update my emergency contact after moving.",HR,Review,HR,HR,0.819
+HIST-0141,Wrong cost center on order,"Hello, Order EXP-5531 was booked to the wrong cost center. Should be 7740. Correct before month-end?",Finance,Finance,Finance,Finance,0.853
+HIST-0151,Printer not found,"Hi, My computer cannot find the floor printer since the network change.",IT,Facilities,IT,IT,0.88
+HIST-0153,Parking permit question,"Hi, How do I renew my parking permit for the autumn?",Facilities,Review,Facilities,Facilities,0.834
+HIST-0155,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT,IT,IT,IT,0.921
+HIST-0160,VPN keeps disconnecting,"Hi support, Working from home and the VPN drops every 20 minutes. Restarting helps briefly.",Facilities,IT,IT,IT,0.915
+HIST-0164,Invoice not paid,A supplier says invoice PO-88123 is overdue and mentions late fees.,Finance,Finance,Finance,Finance,0.907
+HIST-0166,How to claim expenses,"Hi, First time claiming expenses. Is there a guide? Receipts from a project trip.",Finance,Finance,Finance,Finance,0.921
+HIST-0167,Purchase card blocked,My purchase card was declined at checkout. No warning. Balance should be fine.,Finance,Finance,Finance,Finance,0.921
+HIST-0171,Too warm in E201,Room A123 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities,Facilities,Facilities,Facilities,0.891
+HIST-0177,Invoice not paid,Good morning. A supplier says invoice EXP-5531 is overdue and mentions late fees.,Finance,Finance,Finance,Finance,0.884
+HIST-0185,Purchase card blocked,Good morning. My purchase card was declined at checkout. No warning. Balance should be fine.,Finance,Finance,Finance,Finance,0.902
+HIST-0199,Certificate of employment,"Hi support, I need a certificate of employment for my bank before today.",HR,Review,Finance,HR,0.864
+HIST-0200,Parental leave application,I want to apply for parental leave starting in January. Which forms and deadlines apply?,HR,HR,HR,HR,0.896
+HIST-0207,Quote needed for order,"Hi, Procurement asks for a second quote for order PO-88123. What is the process?",HR,Review,Finance,Finance,0.89
+HIST-0211,Forgot my password,"Hi, I forgot my password after the holidays. Can you reset it?",IT,IT,IT,IT,0.903
+HIST-0212,Wrong cost center on order,Order INV-20477 was booked to the wrong cost center. Should be 3310. Correct before month-end?,Finance,Finance,Finance,Finance,0.874
+HIST-0221,Payment reminder received,We got a reminder about INV-19984 although I believe it was paid. Can you check?,Finance,Finance,Finance,Finance,0.862
+HIST-0225,Two-factor app broken,Good morning. New phone and the authenticator no longer generates valid codes.,IT,IT,IT,IT,0.855
+HIST-0229,Pension scheme question,I received a letter about pension options and am unsure which applies to my contract.,HR,HR,HR,HR,0.83
+HIST-0243,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT,IT,IT,IT,0.921
+HIST-0247,Water leak in kitchen,"Hello, Water pooling under the sink in the floor 2 kitchen. Getting worse.",Facilities,Facilities,Facilities,Facilities,0.832
+HIST-0249,Password reset link expired,The reset link you sent expired before I could use it. Can you send a new one?,IT,IT,IT,IT,0.939
+HIST-0252,Door handle loose,"Hi, The handle on the E201 door is about to fall off.",Facilities,Review,Facilities,Facilities,0.86
+HIST-0257,Water leak in kitchen,Good morning. Water pooling under the sink in the floor 2 kitchen. Getting worse.,Facilities,Facilities,Facilities,Facilities,0.837
+HIST-0260,Password reset link expired,"Hello, The reset link you sent expired before I could use it. Can you send a new one?",IT,IT,IT,IT,0.934
+HIST-0263,Payment reminder received,We got a reminder about PO-90112 although I believe it was paid. Can you check?,Finance,Finance,Finance,Finance,0.875
+HIST-0280,Elevator out of order,"Hi support, The east elevator has been standing still since yesterday morning.",Facilities,Review,Facilities,Facilities,0.858
+HIST-0282,Cannot log in after update,Since the system update I can't get into my account. It says my credentials are invalid.,IT,IT,IT,IT,0.927
+HIST-0285,Invoice not paid,A supplier says invoice PO-88123 is overdue and mentions late fees.,Finance,Finance,Finance,Finance,0.907
+HIST-0289,Water leak in kitchen,Water pooling under the sink in the floor 2 kitchen. Getting worse.,Facilities,Facilities,Facilities,Facilities,0.851
+HIST-0290,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT,IT,IT,IT,0.921
+HIST-0292,Light flickering in corridor,The light outside room C310 flickers badly. Two weeks now.,Facilities,Facilities,Facilities,Facilities,0.9
+HIST-0294,Water leak in kitchen,Water pooling under the sink in the floor 2 kitchen. Getting worse.,Facilities,Facilities,Facilities,Facilities,0.851
+HIST-0299,Water leak in kitchen,Water pooling under the sink in the floor 2 kitchen. Getting worse.,Facilities,Facilities,Facilities,Facilities,0.851
+HIST-0304,Cleaning request,"Hello, Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.",Facilities,Facilities,Facilities,Facilities,0.761
+HIST-0310,Name change after marriage,Good morning. I recently married and need my name updated in all systems.,Finance,Review,HR,HR,0.813
+HIST-0319,Request extra whiteboard,Could we get another whiteboard mounted in meeting room E201?,Facilities,Facilities,Facilities,Facilities,0.896
+HIST-0332,Need access to the lab booking system,"Hi, I need access to the finance reporting system before on Thursday. My manager Fatima Rahal has approved.",IT,Facilities,IT,IT,0.84
+HIST-0335,Software install request,"Hi support, I need LabVIEW installed for a project starting next week.",IT,IT,IT,IT,0.896
+HIST-0342,Password reset link expired,The reset link you sent expired before I could use it. Can you send a new one?,IT,IT,IT,IT,0.939
+HIST-0346,Purchase card blocked,"Hello, My purchase card was declined at checkout. No warning. Balance should be fine.",Finance,Finance,Finance,Finance,0.91
+HIST-0353,Two-factor app broken,"Hello, New phone and the authenticator no longer generates valid codes.",IT,IT,IT,IT,0.86
+HIST-0354,Purchase card blocked,My purchase card was declined at checkout. No warning. Balance should be fine.,Finance,Finance,Finance,Finance,0.921
+HIST-0356,Access card not working,"Hi, My access card stopped opening the lab door on floor 3. Main entrance works.",Facilities,Facilities,Facilities,Facilities,0.851
+HIST-0363,Invoice not paid,A supplier says invoice INV-20477 is overdue and mentions late fees.,Finance,Finance,Finance,Finance,0.911
+HIST-0364,Projector broken in B217,"Hi, The projector in room B217 is not getting any signal. Seminar tomorrow at 10.",Facilities,Facilities,Facilities,Facilities,0.821
+HIST-0366,System runs very slowly,"Hello, Everything takes minutes to open since the last update. Restart did not help.",IT,Review,IT,IT,0.885
+HIST-0371,Overtime not paid out,"Hi support, The overtime from the March deadline week is not on my payslip.",Finance,Finance,Finance,Finance,0.847
+HIST-0372,Forgot my password,I forgot my password after the holidays. Can you reset it?,IT,IT,IT,IT,0.898
+HIST-0374,Printer not found,"Hi support, My computer cannot find the floor printer since the network change.",IT,Facilities,IT,IT,0.877
+HIST-0384,Certificate of employment,I need a certificate of employment for my bank before next Monday.,HR,Review,Finance,HR,0.886
+HIST-0386,Forgot my password,"Hello, I forgot my password after the holidays. Can you reset it?",IT,IT,IT,IT,0.894
+HIST-0393,Cleaning request,Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.,Facilities,Facilities,Facilities,Facilities,0.815
+HIST-0398,Budget report access,Good morning. I have taken over budget responsibility for unit 5520 and need the monthly reports.,Finance,Facilities,Finance,Finance,0.852
+HIST-0399,Email not syncing on phone,Work email stopped syncing on my phone since yesterday. Calendar still works.,IT,Review,IT,IT,0.94
+HIST-0408,Invoice not paid,"Hi, A supplier says invoice PO-90112 is overdue and mentions late fees.",Finance,Finance,Finance,Finance,0.891
+HIST-0415,Cannot log in after update,Since the system update I can't get into my account. It says my credentials are invalid.,IT,IT,IT,IT,0.927
+HIST-0420,Budget report access,"Hi support, I have taken over budget responsibility for unit 4410 and need the monthly reports.",Finance,Facilities,Finance,Finance,0.85
+HIST-0423,Missing salary supplement,"My June salary is missing the on-call supplement, about 4 SEK.",Finance,Finance,Finance,Finance,0.833
+HIST-0427,Printer not found,My computer cannot find the floor printer since the network change.,IT,Facilities,IT,IT,0.882
+HIST-0429,Certificate of employment,I need a certificate of employment for my bank before next Monday.,HR,Review,Finance,HR,0.886
+HIST-0433,Overtime not paid out,"Hi, The overtime from the January deadline week is not on my payslip.",Finance,Finance,Finance,Finance,0.827
+HIST-0434,Overtime not paid out,The overtime from the June deadline week is not on my payslip.,Finance,Finance,Finance,Finance,0.806
+HIST-0442,Projector broken in B217,"Hi support, The projector in room B217 is not getting any signal. Seminar next Monday at 10.",Facilities,Facilities,Facilities,Facilities,0.797
+HIST-0444,Confidential conversation request,"Hi support, I would like to speak confidentially with someone about a conflict in my team.",HR,HR,HR,HR,0.873
+HIST-0445,Password reset link expired,The reset link you sent expired before I could use it. Can you send a new one?,IT,IT,IT,IT,0.939
+HIST-0448,Wrong cost center on order,Order EXP-6102 was booked to the wrong cost center. Should be 7740. Correct before month-end?,Facilities,Finance,Finance,Finance,0.863
+HIST-0455,Sick leave reporting,I was sick Monday and Tuesday but the system will not accept retroactive reporting.,HR,HR,HR,HR,0.794
+HIST-0457,Email not syncing on phone,Work email stopped syncing on my phone since yesterday. Calendar still works.,IT,Review,IT,IT,0.94
+HIST-0466,Cannot open attachments,"Hi, Attachments in the webmail refuse to open. Error says format not supported.",IT,Review,IT,IT,0.895
+HIST-0467,Two-factor app broken,"Hi support, New phone and the authenticator no longer generates valid codes.",IT,IT,IT,IT,0.88
+HIST-0471,Missing salary supplement,"My January salary is missing the on-call supplement, about 23 SEK.",Finance,Finance,Finance,Finance,0.788
+HIST-0475,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT,IT,IT,IT,0.922
+HIST-0478,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT,IT,IT,IT,0.921
+HIST-0485,Certificate of employment,I need a certificate of employment for my bank before today.,HR,Review,Finance,HR,0.877
+HIST-0498,Forgot my password,"Hello, I forgot my password after the holidays. Can you reset it?",IT,IT,IT,IT,0.894
+HIST-0500,Name change after marriage,"Hi, I recently married and need my name updated in all systems.",HR,Review,HR,HR,0.832
+HIST-0505,Payment reminder received,"Hi support, We got a reminder about PO-90112 although I believe it was paid. Can you check?",Finance,Finance,Finance,Finance,0.854
+HIST-0512,Missing salary supplement,"My July salary is missing the on-call supplement, about 417 SEK.",Finance,Finance,Finance,Finance,0.813
+HIST-0516,Budget report access,I have taken over budget responsibility for unit 7740 and need the monthly reports.,Finance,Facilities,Finance,Finance,0.88
+HIST-0517,Cannot log in after update,Since the system update I can't get into my account. It says my credentials are invalid.,IT,IT,IT,IT,0.927
+HIST-0518,Budget report access,I have taken over budget responsibility for unit 7740 and need the monthly reports.,Finance,Facilities,Finance,Finance,0.88
+HIST-0520,How to claim expenses,First time claiming expenses. Is there a guide? Receipts from a project trip.,Finance,Finance,Finance,Finance,0.929
+HIST-0530,Pension scheme question,I received a letter about pension options and am unsure which applies to my contract.,HR,HR,HR,HR,0.83
+HIST-0534,Request extra whiteboard,"Hi, Could we get another whiteboard mounted in meeting room E201?",Facilities,Facilities,Facilities,Facilities,0.881
+HIST-0540,Too warm in B217,"Hi, Room A123 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities,Facilities,Facilities,Facilities,0.884
+HIST-0542,Cleaning request,"Hi support, Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.",Facilities,Facilities,Facilities,Facilities,0.786
+HIST-0545,Software install request,"Hi support, I need Adobe Illustrator installed for a project starting next week.",IT,IT,IT,IT,0.889
+HIST-0546,Update emergency contact,I need to update my emergency contact after moving.,HR,Review,HR,HR,0.838
+HIST-0548,Too cold in office,It has been freezing in room E201 all week. Can someone check the heating?,Facilities,Facilities,Facilities,Facilities,0.874
+HIST-0550,System runs very slowly,"Hello, Everything takes minutes to open since the last update. Restart did not help.",IT,Review,IT,IT,0.885
+HIST-0554,Overtime not paid out,The overtime from the January deadline week is not on my payslip.,Finance,Finance,Finance,Finance,0.81
+HIST-0560,Light flickering in corridor,The light outside room A123 flickers badly. Two weeks now.,Facilities,Facilities,Facilities,Facilities,0.905
+HIST-0561,Cleaning request,"Hi, Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.",Facilities,Facilities,Facilities,Facilities,0.779
+HIST-0563,VPN keeps disconnecting,Good morning. Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,Finance,IT,IT,IT,0.905
+HIST-0564,Two-factor app broken,New phone and the authenticator no longer generates valid codes.,IT,IT,IT,IT,0.866
+HIST-0567,Parking permit question,Good morning. How do I renew my parking permit for the autumn?,Facilities,Review,Facilities,Facilities,0.822
+HIST-0568,Shared drive missing,The department shared drive no longer appears in my file explorer.,IT,IT,IT,IT,0.902
+HIST-0572,Cannot log in after update,Since the system update I can't get into my account. It says my credentials are invalid.,IT,IT,IT,IT,0.927
+HIST-0573,System runs very slowly,Everything takes minutes to open since the last update. Restart did not help.,IT,Review,IT,IT,0.899
+HIST-0599,Too warm in B217,Room C310 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities,Facilities,Facilities,Facilities,0.891
+HIST-0603,Printer not found,My computer cannot find the floor printer since the network change.,IT,Facilities,IT,IT,0.882
+HIST-0605,Too cold in office,Good morning. It has been freezing in room C310 all week. Can someone check the heating?,Facilities,Facilities,Facilities,Facilities,0.848
+HIST-0609,Cannot open attachments,Attachments in the webmail refuse to open. Error says format not supported.,IT,Review,IT,IT,0.897
+HIST-0610,Laptop will not start,"Hi, My laptop shows a black screen when I press the power button. I have a deadline next Monday.",IT,IT,IT,IT,0.935
+HIST-0623,Need access to the HR portal admin view,Good morning. I need access to the finance reporting system before tomorrow. My manager Sara Öberg has approved.,IT,Facilities,HR,IT,0.887
+HIST-0625,Door handle loose,The handle on the A123 door is about to fall off.,Facilities,Review,Facilities,Facilities,0.861
+HIST-0628,Update emergency contact,"Hi, I need to update my emergency contact after moving.",HR,Review,HR,HR,0.819
+HIST-0630,System runs very slowly,"Hello, Everything takes minutes to open since the last update. Restart did not help.",IT,Review,IT,IT,0.885
+HIST-0632,System runs very slowly,"Hi, Everything takes minutes to open since the last update. Restart did not help.",IT,Review,IT,IT,0.898
+HIST-0639,Screen flickering,"Hello, External monitor flickers constantly. Different cable did not help.",IT,IT,IT,IT,0.901
+HIST-0640,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT,IT,IT,IT,0.922
+HIST-0651,Payment reminder received,"Hi, We got a reminder about EXP-5531 although I believe it was paid. Can you check?",Finance,Finance,Finance,Finance,0.868
+HIST-0656,Wrong cost center on order,"Hi, Order INV-20477 was booked to the wrong cost center. Should be 7740. Correct before month-end?",Finance,Finance,Finance,Finance,0.865
+HIST-0663,Purchase card blocked,Good morning. My purchase card was declined at checkout. No warning. Balance should be fine.,Finance,Finance,Finance,Finance,0.902
+HIST-0670,Missing salary supplement,"My January salary is missing the on-call supplement, about 417 SEK.",Finance,Finance,Finance,Finance,0.798
+HIST-0672,Confidential conversation request,"Hi, I would like to speak confidentially with someone about a conflict in my team.",HR,HR,HR,HR,0.874
+HIST-0673,System runs very slowly,Good morning. Everything takes minutes to open since the last update. Restart did not help.,IT,Review,IT,IT,0.875
+HIST-0675,Need access to the HR portal admin view,I need access to the finance reporting system before on Thursday. My manager Anna Lindberg has approved.,IT,Facilities,HR,IT,0.87
+HIST-0683,Too warm in C310,Good morning. Room A123 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities,Facilities,Facilities,Facilities,0.88
+HIST-0690,Payment reminder received,"Hi, We got a reminder about INV-20477 although I believe it was paid. Can you check?",Finance,Finance,Finance,Finance,0.859
+HIST-0692,Door handle loose,"Hello, The handle on the E201 door is about to fall off.",Facilities,Review,Facilities,Facilities,0.855
+HIST-0714,Cleaning request,Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.,Facilities,Facilities,Facilities,Facilities,0.815
+HIST-0715,Parental leave application,Good morning. I want to apply for parental leave starting in June. Which forms and deadlines apply?,HR,HR,HR,HR,0.892
+HIST-0717,Purchase card blocked,"Hi support, My purchase card was declined at checkout. No warning. Balance should be fine.",Finance,Finance,Finance,Finance,0.909
+HIST-0720,Update emergency contact,"Hello, I need to update my emergency contact after moving.",HR,Review,HR,HR,0.823
+HIST-0722,Travel expense claim,I submitted travel expenses from the Copenhagen conference weeks ago. Reference PO-90112.,Finance,Finance,Finance,Finance,0.794
+HIST-0730,Cannot log in after update,Since the system update I can't get into my account. It says my credentials are invalid.,IT,IT,IT,IT,0.927
+HIST-0732,Update emergency contact,"Hello, I need to update my emergency contact after moving.",HR,Review,HR,HR,0.823
+HIST-0733,Screen flickering,Good morning. External monitor flickers constantly. Different cable did not help.,IT,IT,IT,IT,0.89
+HIST-0735,Broken chair,"Hi, The chair at desk 417 has a broken armrest and tilts to one side.",Facilities,Review,Facilities,Facilities,0.828
+HIST-0740,Parking permit question,How do I renew my parking permit for the autumn?,Facilities,Review,Facilities,Facilities,0.859
+HIST-0741,VPN keeps disconnecting,Good morning. Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT,IT,IT,IT,0.905
+HIST-0746,Parking permit question,How do I renew my parking permit for the autumn?,Facilities,Review,Facilities,Facilities,0.859
+HIST-0753,Sick leave reporting,"Hi support, I was sick Monday and Tuesday but the system will not accept retroactive reporting.",HR,HR,HR,HR,0.753
+HIST-0766,Travel expense claim,I submitted travel expenses from the Munich conference weeks ago. Reference INV-19984.,Finance,Finance,Finance,Finance,0.838
+HIST-0769,Access card not working,"Hello, My access card stopped opening the lab door on floor 3. Main entrance works.",Facilities,Facilities,Facilities,Facilities,0.852
+HIST-0772,Two-factor app broken,"Hi support, New phone and the authenticator no longer generates valid codes.",IT,IT,IT,IT,0.88
+HIST-0777,Purchase card blocked,"Hi support, My purchase card was declined at checkout. No warning. Balance should be fine.",Finance,Finance,Finance,Finance,0.909
+HIST-0789,New employee onboarding,"Hi support, My new team member starts tomorrow. Which registrations must be done before then?",Finance,Review,HR,HR,0.71
+HIST-0790,Confidential conversation request,"Hello, I would like to speak confidentially with someone about a conflict in my team.",HR,HR,HR,HR,0.889
+HIST-0795,Cannot open attachments,Good morning. Attachments in the webmail refuse to open. Error says format not supported.,IT,Review,IT,IT,0.873
+HIST-0799,Password reset link expired,The reset link you sent expired before I could use it. Can you send a new one?,IT,IT,IT,IT,0.939
+HIST-0804,Password reset link expired,"Hi, The reset link you sent expired before I could use it. Can you send a new one?",IT,IT,IT,IT,0.936
+HIST-0805,Question about vacation days,How many vacation days do I have left? The portal shows two different numbers.,HR,HR,HR,HR,0.872
+HIST-0806,Invoice not paid,A supplier says invoice PO-88123 is overdue and mentions late fees.,Finance,Finance,Finance,Finance,0.907
+HIST-0812,Budget report access,"Hello, I have taken over budget responsibility for unit 7740 and need the monthly reports.",Finance,Facilities,Finance,Finance,0.855
+HIST-0815,Printer not found,My computer cannot find the floor printer since the network change.,IT,Facilities,IT,IT,0.882
+HIST-0818,Door handle loose,Good morning. The handle on the A123 door is about to fall off.,Facilities,Review,Facilities,Facilities,0.858
+HIST-0824,Printer not found,My computer cannot find the floor printer since the network change.,IT,Facilities,IT,IT,0.882
+HIST-0831,VPN keeps disconnecting,"Hi support, Working from home and the VPN drops every 20 minutes. Restarting helps briefly.",IT,IT,IT,IT,0.915
+HIST-0833,Certificate of employment,I need a certificate of employment for my bank before next week.,HR,Review,Finance,HR,0.865
+HIST-0835,Cannot log in after update,Good morning. Since the system update I can't get into my account. It says my credentials are invalid.,IT,IT,IT,IT,0.912
+HIST-0844,Travel expense claim,Good morning. I submitted travel expenses from the Munich conference weeks ago. Reference EXP-5531.,Finance,Finance,Finance,Finance,0.82
+HIST-0847,Invoice not paid,"Hi, A supplier says invoice EXP-6102 is overdue and mentions late fees.",Finance,Finance,Finance,Finance,0.902
+HIST-0862,New employee onboarding,My new team member starts next Monday. Which registrations must be done before then?,HR,Review,HR,HR,0.751
+HIST-0875,Certificate of employment,I need a certificate of employment for my bank before on Thursday.,HR,Review,Finance,HR,0.876
+HIST-0882,Screen flickering,"Hello, External monitor flickers constantly. Different cable did not help.",IT,IT,IT,IT,0.901
+HIST-0893,Pension scheme question,I received a letter about pension options and am unsure which applies to my contract.,HR,HR,HR,HR,0.83
+HIST-0904,Cleaning request,Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.,Facilities,Facilities,Facilities,Facilities,0.815
+HIST-0906,Budget report access,"Hi support, I have taken over budget responsibility for unit 7740 and need the monthly reports.",Finance,Facilities,Finance,Finance,0.861
+HIST-0908,Cannot log in after update,"Hi, Since the system update I can't get into my account. It says my credentials are invalid.",IT,IT,IT,IT,0.923
+HIST-0909,Shared drive missing,The department shared drive no longer appears in my file explorer.,IT,IT,IT,IT,0.902
+HIST-0913,Broken chair,The chair at desk 1450 has a broken armrest and tilts to one side.,Facilities,Review,Facilities,Facilities,0.837
+HIST-0914,Overtime not paid out,"Hi, The overtime from the June deadline week is not on my payslip.",Finance,Finance,Finance,Finance,0.823
+HIST-0927,Wrong cost center on order,Good morning. Order EXP-6102 was booked to the wrong cost center. Should be 5520. Correct before month-end?,Finance,Finance,Finance,Finance,0.872
+HIST-0928,Projector broken in B217,The projector in room E201 is not getting any signal. Seminar on Thursday at 10.,Facilities,Facilities,Facilities,Facilities,0.803
+HIST-0929,Projector broken in F114,The projector in room D105 is not getting any signal. Seminar tomorrow at 10.,Facilities,Facilities,Facilities,Facilities,0.837
+HIST-0934,Need access to the lab booking system,"Hello, I need access to the HR portal admin view before on Thursday. My manager Li Wei has approved.",IT,Facilities,IT,IT,0.887
+HIST-0935,Cleaning request,Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.,Facilities,Facilities,Facilities,Facilities,0.815
+HIST-0964,Shared drive missing,The department shared drive no longer appears in my file explorer.,IT,IT,IT,IT,0.902
+HIST-0973,Parental leave application,Good morning. I want to apply for parental leave starting in January. Which forms and deadlines apply?,HR,HR,HR,HR,0.89
+HIST-0975,Overtime not paid out,"Hello, The overtime from the January deadline week is not on my payslip.",Finance,Finance,Finance,Finance,0.809
+HIST-0988,Quote needed for order,Procurement asks for a second quote for order PO-88123. What is the process?,Finance,Review,Finance,Finance,0.889
+HIST-1001,How to claim expenses,"Hello, First time claiming expenses. Is there a guide? Receipts from a project trip.",Finance,Finance,Finance,Finance,0.916
+HIST-1009,Parental leave application,Good morning. I want to apply for parental leave starting in August. Which forms and deadlines apply?,HR,HR,HR,HR,0.895
+HIST-1013,Cannot log in after update,"Hi support, Since the system update I can't get into my account. It says my credentials are invalid.",IT,IT,IT,IT,0.92
+HIST-1014,Screen flickering,"Hello, External monitor flickers constantly. Different cable did not help.",IT,IT,IT,IT,0.901
+HIST-1020,VPN keeps disconnecting,"Hi, Working from home and the VPN drops every 20 minutes. Restarting helps briefly.",IT,IT,IT,IT,0.919
+HIST-1023,Sick leave reporting,I was sick Monday and Tuesday but the system will not accept retroactive reporting.,HR,HR,HR,HR,0.794
+HIST-1031,Cannot log in after update,Since the system update I can't get into my account. It says my credentials are invalid.,IT,IT,IT,IT,0.927
+HIST-1039,Cleaning request,Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.,HR,Facilities,Facilities,Facilities,0.815
+HIST-1041,Too warm in B217,Room F114 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities,Facilities,Facilities,Facilities,0.891
+HIST-1045,System runs very slowly,"Hello, Everything takes minutes to open since the last update. Restart did not help.",IT,Review,IT,IT,0.885
+HIST-1050,Payment reminder received,Good morning. We got a reminder about INV-19984 although I believe it was paid. Can you check?,Finance,Finance,Finance,Finance,0.842
+HIST-1065,Forgot my password,Good morning. I forgot my password after the holidays. Can you reset it?,IT,IT,IT,IT,0.875
+HIST-1066,Light flickering in corridor,"Hello, The light outside room E201 flickers badly. Two weeks now.",Facilities,Facilities,Facilities,Facilities,0.903
+HIST-1068,Missing salary supplement,"Hi, My July salary is missing the on-call supplement, about 1450 SEK.",Finance,Finance,Finance,Finance,0.849
+HIST-1075,Missing salary supplement,"Hi support, My June salary is missing the on-call supplement, about 23 SEK.",Finance,Finance,Finance,Finance,0.811
+HIST-1087,Invoice not paid,A supplier says invoice PO-90112 is overdue and mentions late fees.,Finance,Finance,Finance,Finance,0.899
+HIST-1095,Sick leave reporting,I was sick Monday and Tuesday but the system will not accept retroactive reporting.,HR,HR,HR,HR,0.794
+HIST-1098,Sick leave reporting,Good morning. I was sick Monday and Tuesday but the system will not accept retroactive reporting.,HR,HR,HR,HR,0.772
+HIST-1099,How to claim expenses,First time claiming expenses. Is there a guide? Receipts from a project trip.,Finance,Finance,Finance,Finance,0.929
+HIST-1101,Software install request,"Hello, I need AutoCAD installed for a project starting next week.",IT,IT,IT,IT,0.888
+HIST-1115,Parking permit question,"Hi support, How do I renew my parking permit for the autumn?",Facilities,Review,Facilities,Facilities,0.833
+HIST-1120,Need access to the lab booking system,"Hi support, I need access to the HR portal admin view before next week. My manager Anna Lindberg has approved.",IT,Facilities,IT,IT,0.893
+HIST-1128,Purchase card blocked,My purchase card was declined at checkout. No warning. Balance should be fine.,Finance,Finance,Finance,Finance,0.921
+HIST-1132,Email not syncing on phone,"Hi, Work email stopped syncing on my phone since yesterday. Calendar still works.",IT,Review,IT,IT,0.936
+HIST-1137,Wrong cost center on order,Good morning. Order INV-19984 was booked to the wrong cost center. Should be 4410. Correct before month-end?,Finance,Finance,Finance,Finance,0.858
+HIST-1141,Cannot open attachments,Attachments in the webmail refuse to open. Error says format not supported.,Facilities,Review,IT,IT,0.897
+HIST-1146,Cannot log in after update,Good morning. Since the system update I can't get into my account. It says my credentials are invalid.,HR,IT,IT,IT,0.912
+HIST-1156,Question about vacation days,"Hello, How many vacation days do I have left? The portal shows two different numbers.",HR,HR,HR,HR,0.864
+HIST-1158,Need access to the data warehouse,"Hi, I need access to the HR portal admin view before on Friday. My manager Sara Öberg has approved.",IT,Facilities,IT,IT,0.872
+HIST-1162,Screen flickering,Good morning. External monitor flickers constantly. Different cable did not help.,IT,IT,IT,IT,0.89
+HIST-1163,VPN keeps disconnecting,Good morning. Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT,IT,IT,IT,0.905
+HIST-1167,Software install request,"Hello, I need AutoCAD installed for a project starting next week.",IT,IT,IT,IT,0.888
+HIST-1170,Forgot my password,I forgot my password after the holidays. Can you reset it?,IT,IT,IT,IT,0.898
+HIST-1171,Elevator out of order,The east elevator has been standing still since yesterday morning.,Facilities,Review,Facilities,Facilities,0.879
+HIST-1174,Payment reminder received,"Hi, We got a reminder about PO-90112 although I believe it was paid. Can you check?",Finance,Finance,Finance,Finance,0.857
+HIST-1180,Forgot my password,"Hello, I forgot my password after the holidays. Can you reset it?",IT,IT,IT,IT,0.894
+HIST-1181,Light flickering in corridor,The light outside room F114 flickers badly. Two weeks now.,Facilities,Facilities,Facilities,Facilities,0.906
+HIST-1184,Too cold in office,"Hi, It has been freezing in room F114 all week. Can someone check the heating?",Facilities,Facilities,Facilities,Facilities,0.858
+HIST-1185,Sick leave reporting,"Hi support, I was sick Monday and Tuesday but the system will not accept retroactive reporting.",HR,HR,HR,HR,0.753
+HIST-1197,Purchase card blocked,"Hello, My purchase card was declined at checkout. No warning. Balance should be fine.",Finance,Finance,Finance,Finance,0.91
+HIST-1200,Overtime not paid out,"Hi, The overtime from the November deadline week is not on my payslip.",Finance,Finance,Finance,Finance,0.853
+HIST-1203,Name change after marriage,"Hi support, I recently married and need my name updated in all systems.",HR,Review,HR,HR,0.818
+HIST-1206,Need access to the finance reporting system,I need access to the finance reporting system before next week. My manager Fatima Rahal has approved.,IT,Facilities,Finance,IT,0.85
+HIST-1214,Cannot open attachments,"Hi support, Attachments in the webmail refuse to open. Error says format not supported.",IT,Review,IT,IT,0.886
+HIST-1215,System runs very slowly,Everything takes minutes to open since the last update. Restart did not help.,IT,Review,IT,IT,0.899
+HIST-1220,Payment reminder received,"Hi support, We got a reminder about INV-20477 although I believe it was paid. Can you check?",Finance,Finance,Finance,Finance,0.856
+HIST-1221,Payment reminder received,"Hi support, We got a reminder about PO-88123 although I believe it was paid. Can you check?",Finance,Finance,Finance,Finance,0.865
+HIST-1223,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT,IT,IT,IT,0.921
+HIST-1228,Screen flickering,Good morning. External monitor flickers constantly. Different cable did not help.,IT,IT,IT,IT,0.89
+HIST-1234,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT,IT,IT,IT,0.922
+HIST-1237,Door handle loose,The handle on the C310 door is about to fall off.,Facilities,Review,Facilities,Facilities,0.875
+HIST-1239,Forgot my password,Good morning. I forgot my password after the holidays. Can you reset it?,IT,IT,IT,IT,0.875
+HIST-1243,Update emergency contact,"Hi, I need to update my emergency contact after moving.",HR,Review,HR,HR,0.819
+HIST-1247,Cleaning request,"Hi support, Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.",Facilities,Facilities,Facilities,Facilities,0.786
+HIST-1251,Name change after marriage,"Hello, I recently married and need my name updated in all systems.",HR,Review,HR,HR,0.807
+HIST-1261,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT,IT,IT,IT,0.922
+HIST-1275,New employee onboarding,Good morning. My new team member starts today. Which registrations must be done before then?,HR,Review,HR,HR,0.737
+HIST-1279,Shared drive missing,The department shared drive no longer appears in my file explorer.,IT,IT,IT,IT,0.902
+HIST-1284,Overtime not paid out,"Hi support, The overtime from the August deadline week is not on my payslip.",Finance,Finance,Finance,Finance,0.825
+HIST-1286,Confidential conversation request,I would like to speak confidentially with someone about a conflict in my team.,HR,HR,HR,HR,0.889
+HIST-1288,Quote needed for order,"Hi support, Procurement asks for a second quote for order INV-20477. What is the process?",Finance,Review,Finance,Finance,0.892
+HIST-1290,Update emergency contact,"Hi, I need to update my emergency contact after moving.",HR,Review,HR,HR,0.819
+HIST-1299,Forgot my password,"Hi support, I forgot my password after the holidays. Can you reset it?",IT,IT,IT,IT,0.9
+HIST-1306,New employee onboarding,"Hello, My new team member starts next week. Which registrations must be done before then?",HR,Review,HR,HR,0.696
+HIST-1311,Update emergency contact,"Hi, I need to update my emergency contact after moving.",HR,Review,HR,HR,0.819
+HIST-1315,Printer not found,My computer cannot find the floor printer since the network change.,IT,Facilities,IT,IT,0.882
+HIST-1317,Screen flickering,"Hi support, External monitor flickers constantly. Different cable did not help.",IT,IT,IT,IT,0.909
+HIST-1318,Confidential conversation request,I would like to speak confidentially with someone about a conflict in my team.,HR,HR,HR,HR,0.889
+HIST-1324,Software install request,"Hello, I need SPSS installed for a project starting next week.",IT,IT,IT,IT,0.873
+HIST-1325,Cannot open attachments,Good morning. Attachments in the webmail refuse to open. Error says format not supported.,IT,Review,IT,IT,0.873
+HIST-1326,System runs very slowly,Good morning. Everything takes minutes to open since the last update. Restart did not help.,IT,Review,IT,IT,0.875
+HIST-1329,New employee onboarding,"Hi, My new team member starts on Thursday. Which registrations must be done before then?",HR,Review,HR,HR,0.7
+HIST-1330,Shared drive missing,The department shared drive no longer appears in my file explorer.,IT,IT,IT,IT,0.902
+HIST-1332,Projector broken in A123,The projector in room E201 is not getting any signal. Seminar today at 10.,Facilities,Facilities,Facilities,Facilities,0.819
+HIST-1334,Missing salary supplement,"My August salary is missing the on-call supplement, about 88 SEK.",Finance,Finance,Finance,Finance,0.801
+HIST-1338,Laptop will not start,"Hi, My laptop shows a black screen when I press the power button. I have a deadline next Monday.",IT,IT,IT,IT,0.935
+HIST-1348,Broken chair,The chair at desk 4 has a broken armrest and tilts to one side.,Facilities,Review,Facilities,Facilities,0.851
+HIST-1350,Projector broken in E201,The projector in room A123 is not getting any signal. Seminar on Thursday at 10.,Facilities,Facilities,Facilities,Facilities,0.804
+HIST-1356,Printer not found,"Hi, My computer cannot find the floor printer since the network change.",IT,Facilities,IT,IT,0.88
+HIST-1359,Missing salary supplement,"My March salary is missing the on-call supplement, about 88 SEK.",Finance,Finance,Finance,Finance,0.805
+HIST-1367,Quote needed for order,Procurement asks for a second quote for order EXP-6102. What is the process?,Finance,Review,Finance,Finance,0.899
+HIST-1368,Quote needed for order,Good morning. Procurement asks for a second quote for order PO-88123. What is the process?,Finance,Review,Finance,Finance,0.875
+HIST-1382,Printer not found,"Hi support, My computer cannot find the floor printer since the network change.",IT,Facilities,IT,IT,0.877
+HIST-1391,Two-factor app broken,Good morning. New phone and the authenticator no longer generates valid codes.,IT,IT,IT,IT,0.855
+HIST-1398,Parental leave application,"Hi support, I want to apply for parental leave starting in January. Which forms and deadlines apply?",HR,HR,HR,HR,0.884
+HIST-1400,Cleaning request,"Hello, Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.",Facilities,Facilities,Facilities,Facilities,0.761
+HIST-1403,Parking permit question,"Hi support, How do I renew my parking permit for the autumn?",Facilities,Review,Facilities,Facilities,0.833
+HIST-1404,Forgot my password,"Hi, I forgot my password after the holidays. Can you reset it?",IT,IT,IT,IT,0.903
+HIST-1406,Too cold in office,"Hi support, It has been freezing in room F114 all week. Can someone check the heating?",Facilities,Facilities,Facilities,Facilities,0.862
+HIST-1424,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT,IT,IT,IT,0.921
+HIST-1436,Elevator out of order,The east elevator has been standing still since yesterday morning.,Facilities,Review,Facilities,Facilities,0.879
+HIST-1442,Elevator out of order,Good morning. The east elevator has been standing still since yesterday morning.,Facilities,Review,Facilities,Facilities,0.871
+HIST-1443,Laptop will not start,"Hi, My laptop shows a black screen when I press the power button. I have a deadline tomorrow.",IT,IT,IT,IT,0.932
+HIST-1450,Two-factor app broken,"Hi, New phone and the authenticator no longer generates valid codes.",IT,IT,IT,IT,0.887
+HIST-1452,Light flickering in corridor,The light outside room C310 flickers badly. Two weeks now.,Facilities,Facilities,Facilities,Facilities,0.9
+HIST-1455,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline tomorrow.,IT,IT,IT,IT,0.935
+HIST-1460,Missing salary supplement,"Good morning. My November salary is missing the on-call supplement, about 2300 SEK.",Finance,Finance,Finance,Finance,0.793
+HIST-1461,Printer not found,"Hello, My computer cannot find the floor printer since the network change.",IT,Facilities,IT,IT,0.866
+HIST-1466,Wrong cost center on order,Good morning. Order EXP-5531 was booked to the wrong cost center. Should be 3310. Correct before month-end?,Finance,Finance,Finance,Finance,0.86
+HIST-1467,Travel expense claim,"Hi support, I submitted travel expenses from the Tampere conference weeks ago. Reference EXP-5531.",Finance,Finance,Finance,Finance,0.774
+HIST-1480,Elevator out of order,Good morning. The east elevator has been standing still since yesterday morning.,Facilities,Review,Facilities,Facilities,0.871
+HIST-1489,Quote needed for order,Procurement asks for a second quote for order EXP-6102. What is the process?,Finance,Review,Finance,Finance,0.899
+HIST-1490,Purchase card blocked,"Hello, My purchase card was declined at checkout. No warning. Balance should be fine.",Finance,Finance,Finance,Finance,0.91
+HIST-1491,Email not syncing on phone,Work email stopped syncing on my phone since yesterday. Calendar still works.,IT,Review,IT,IT,0.94

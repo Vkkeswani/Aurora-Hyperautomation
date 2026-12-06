@@ -1,0 +1,785 @@
+{
+  "name": "aurora-intelligent",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "a466b5ab-c25c-4979-a018-6bac900f376d",
+      "name": "When clicking Execute",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        64
+      ]
+    },
+    {
+      "parameters": {
+        "fileSelector": "==/REPLACE/WITH/YOUR/FOLDER/tickets_lab2.csv",
+        "options": {}
+      },
+      "id": "249f7816-ee4b-4863-876b-40402b85cde6",
+      "name": "Read CSV",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        400,
+        64
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "546cdcca-ae8a-45eb-845b-3195ad3b00cd",
+      "name": "Parse CSV",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        608,
+        64
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8600/classify",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { subject: $json.subject, body: $json.body } }}",
+        "options": {}
+      },
+      "id": "e31e7448-b203-47a2-b1e3-4e9a5239dee9",
+      "name": "Ask the model",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        816,
+        176
+      ],
+      "notesInFlow": true,
+      "notes": "POST to model_service.py. Answers predicted_team and confidence."
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "id": "1bf8ffdb-821d-4959-a01c-d7c2e8209d52",
+      "name": "Attach prediction",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1040,
+        64
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "c0",
+                    "leftValue": "={{ $json.confidence }}",
+                    "rightValue": "={{ $('Settings').first().json.threshold }}",
+                    "operator": {
+                      "type": "number",
+                      "operation": "gte"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "auto"
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra",
+          "renameFallbackOutput": "assist"
+        }
+      },
+      "id": "e610b31a-2f09-424c-9be7-9f9e5376d05e",
+      "name": "Choose lane",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        1264,
+        96
+      ],
+      "notesInFlow": true,
+      "notes": "Confidence at or above the threshold: auto. Everything else: assist."
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "lane",
+              "value": "auto",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "reason",
+              "value": "={{ 'conf>=' + $('Settings').first().json.threshold }}",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "decided_at",
+              "value": "={{ $now.toISO() }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "2ed16e41-ed72-417c-bf00-7e027c8a1108",
+      "name": "Stamp auto",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1504,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "lane",
+              "value": "assist",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "reason",
+              "value": "={{ 'conf<' + $('Settings').first().json.threshold }}",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "decided_at",
+              "value": "={{ $now.toISO() }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "ea0647e1-31fe-4c4c-b0ed-ee5ebc99169a",
+      "name": "Stamp assist",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1504,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:11434/api/generate",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ {\n  model: \"llama3.2:3b\",\n  stream: false,\n  prompt: \"You draft internal service desk replies. Based on this ticket, write a short, polite draft reply (3-4 sentences) for a human reviewer to edit. Do not promise anything specific. Write only the reply text addressed to the requester: start with Hello, never say that anything has already been done, checked or forwarded, do not use placeholders in brackets or add any remarks to the reviewer, and end with exactly: Kind regards, Aurora Service Desk. Ticket subject: \" + $json.subject + \". Ticket body: \" + $json.body\n} }}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "272e5c7a-32ae-4d13-a389-94ff41067300",
+      "name": "Draft a reply",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1744,
+        368
+      ],
+      "notesInFlow": true,
+      "notes": "Ollama writes a draft. Only this lane has one."
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "draft",
+              "value": "={{ $json.response.trim() }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "98653098-bbe2-4733-828d-8fcc6e73cab2",
+      "name": "Keep the draft",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1968,
+        368
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "id": "99721ebc-10fb-4bcb-955e-c78033839393",
+      "name": "Attach draft",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        2176,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "numberInputs": 3
+      },
+      "id": "b9c573c3-52d0-45a8-a7e8-e925e86c352d",
+      "name": "All lanes",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        2400,
+        64
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "ticket_id",
+              "value": "={{ $json.ticket_id }}",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "lane",
+              "value": "={{ $json.lane }}",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "reason",
+              "value": "={{ $json.reason }}",
+              "type": "string"
+            },
+            {
+              "id": "a3",
+              "name": "predicted_team",
+              "value": "={{ $json.predicted_team }}",
+              "type": "string"
+            },
+            {
+              "id": "a4",
+              "name": "confidence",
+              "value": "={{ $json.confidence }}",
+              "type": "string"
+            },
+            {
+              "id": "a5",
+              "name": "decided_at",
+              "value": "={{ $json.decided_at }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "df758df0-a56a-42e0-83c0-94abb8c23f6b",
+      "name": "Log columns",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        2624,
+        64
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "0e173d4a-65e3-487d-9086-5af6452edd26",
+      "name": "To CSV (decision log)",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2848,
+        64
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "=/REPLACE/WITH/YOUR/FOLDER/decision_log.csv",
+        "options": {}
+      },
+      "id": "2c83c64c-7408-4c06-94a7-85952641e615",
+      "name": "Write decision log",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        3056,
+        64
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "ticket_id",
+              "value": "={{ $json.ticket_id }}",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "subject",
+              "value": "={{ $json.subject }}",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "body",
+              "value": "={{ $json.body }}",
+              "type": "string"
+            },
+            {
+              "id": "a3",
+              "name": "predicted_team",
+              "value": "={{ $json.predicted_team }}",
+              "type": "string"
+            },
+            {
+              "id": "a4",
+              "name": "confidence",
+              "value": "={{ $json.confidence }}",
+              "type": "string"
+            },
+            {
+              "id": "a5",
+              "name": "draft",
+              "value": "={{ $json.draft }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "e76b721d-66b4-4615-89de-0cc31c58dc00",
+      "name": "Queue columns",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        2624,
+        368
+      ]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "162dfb7d-bbe3-49c4-b8c9-ad4df206f0ef",
+      "name": "To CSV (review queue)",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2848,
+        368
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "=/REPLACE/WITH/YOUR/FOLDER/review_queue.csv",
+        "options": {}
+      },
+      "id": "689ac691-edeb-48e1-956e-4dd5cd1439f4",
+      "name": "Write review queue",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        3056,
+        368
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "lane",
+              "value": "escalate",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "reason",
+              "value": "=policy-HR",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "decided_at",
+              "value": "={{ $now.toISO() }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "2857b07f-7091-4cca-9b45-4f050f7d8369",
+      "name": "Stamp escalate",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1984,
+        -320
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "3c23fc18-13d9-4e9f-bdc9-868306bbcfcd",
+              "leftValue": "={{ $json.predicted_team }}",
+              "rightValue": "HR",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1200,
+        -304
+      ],
+      "id": "a58947ca-0062-452c-8763-31e20b41737f",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "folder",
+              "value": "/REPLACE/WITH/YOUR/FOLDER",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "threshold",
+              "value": 0.6,
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "8c9abfca-71ed-4744-9987-4d55e0d4fe18",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        208,
+        64
+      ],
+      "notesInFlow": true,
+      "notes": "Configuration. Change the folder and the threshold here, nowhere else."
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking Execute": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read CSV": {
+      "main": [
+        [
+          {
+            "node": "Parse CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse CSV": {
+      "main": [
+        [
+          {
+            "node": "Attach prediction",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Ask the model",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ask the model": {
+      "main": [
+        [
+          {
+            "node": "Attach prediction",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Attach prediction": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Choose lane": {
+      "main": [
+        [
+          {
+            "node": "Stamp auto",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Stamp assist",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Stamp assist": {
+      "main": [
+        [
+          {
+            "node": "Draft a reply",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Attach draft",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Draft a reply": {
+      "main": [
+        [
+          {
+            "node": "Keep the draft",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Keep the draft": {
+      "main": [
+        [
+          {
+            "node": "Attach draft",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Stamp auto": {
+      "main": [
+        [
+          {
+            "node": "All lanes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Attach draft": {
+      "main": [
+        [
+          {
+            "node": "All lanes",
+            "type": "main",
+            "index": 1
+          },
+          {
+            "node": "Queue columns",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "All lanes": {
+      "main": [
+        [
+          {
+            "node": "Log columns",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log columns": {
+      "main": [
+        [
+          {
+            "node": "To CSV (decision log)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "To CSV (decision log)": {
+      "main": [
+        [
+          {
+            "node": "Write decision log",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Queue columns": {
+      "main": [
+        [
+          {
+            "node": "To CSV (review queue)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "To CSV (review queue)": {
+      "main": [
+        [
+          {
+            "node": "Write review queue",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Stamp escalate": {
+      "main": [
+        [
+          {
+            "node": "All lanes",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Stamp escalate",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Choose lane",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Read CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "d4ba2a32-77c3-4a86-89ef-5b7d2bd392b0",
+  "meta": {
+    "instanceId": "8d2ccdee89cb07314fe47cc636fd519af675872f98a1926e3a57410f769a69b9"
+  },
+  "nodeGroups": [],
+  "id": "136SiuFNRGmt7ZpL",
+  "tags": []
+}

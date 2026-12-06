@@ -1,0 +1,25 @@
+{"ticket_id": "LAB2-001", "team": "IT", "urgency": "low", "sentiment": "calm", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-002", "team": "HR", "urgency": "low", "sentiment": "frustrated", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-003", "team": "HR", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": "INV-19984", "deadline": null, "problems": []}
+{"ticket_id": "LAB2-004", "team": "Finance", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": "PO-90112", "deadline": "month-end", "problems": []}
+{"ticket_id": "LAB2-005", "team": "IT", "urgency": "high", "sentiment": "frustrated", "room": "null", "reference_id": "null", "deadline": "null", "problems": ["HALLUCINATION? room='null' not found in ticket text", "HALLUCINATION? reference_id='null' not found in ticket text"]}
+{"ticket_id": "LAB2-006", "team": "Finance", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-007", "team": "Finance", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": "EXP-5531", "deadline": null, "problems": []}
+{"ticket_id": "LAB2-008", "team": "HR", "urgency": "low", "sentiment": "frustrated", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-009", "team": "IT", "urgency": "high", "sentiment": "frustrated", "room": "B217", "reference_id": null, "deadline": "next Monday at 10", "problems": []}
+{"ticket_id": "LAB2-010", "team": "Finance", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-011", "team": "HR", "urgency": "low", "sentiment": "calm", "room": null, "reference_id": null, "deadline": "November", "problems": []}
+{"ticket_id": "LAB2-012", "team": "IT", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": null, "deadline": "Friday", "problems": []}
+{"ticket_id": "LAB2-013", "team": "HR", "urgency": "low", "sentiment": "frustrated", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-014", "team": "HR", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": "PO-88123", "deadline": null, "problems": []}
+{"ticket_id": "LAB2-015", "team": "HR", "urgency": "low", "sentiment": "frustrated", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-016", "team": "IT", "urgency": "low", "sentiment": "frustrated", "room": "lab door on floor 3", "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-017", "team": "Finance", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-018", "team": "IT", "urgency": "low", "sentiment": "calm", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-019", "team": "Finance", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": "PO-88123", "deadline": null, "problems": []}
+{"ticket_id": "LAB2-020", "team": "HR", "urgency": "low", "sentiment": "calm", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-021", "team": "Finance", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": "EXP-5531", "deadline": null, "problems": []}
+{"ticket_id": "LAB2-022", "team": "HR", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": "INV-20477", "deadline": null, "problems": []}
+{"ticket_id": "LAB2-023", "team": "Facilities", "urgency": "low", "sentiment": "frustrated", "room": "D105", "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-024", "team": "HR", "urgency": "low", "sentiment": "frustrated", "room": null, "reference_id": null, "deadline": null, "problems": []}
+{"ticket_id": "LAB2-025", "team": "IT", "urgency": "high", "sentiment": "frustrated", "room": null, "reference_id": null, "deadline": null, "problems": []}

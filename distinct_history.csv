@@ -1,0 +1,582 @@
+ticket_id,subject,body,team
+HIST-0001,Question about vacation days,Good morning. How many vacation days do I have left? The portal shows two different numbers.,HR
+HIST-0002,Email not syncing on phone,"Hi, Work email stopped syncing on my phone since yesterday. Calendar still works.",IT
+HIST-0003,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT
+HIST-0004,Certificate of employment,"Hello, I need a certificate of employment for my bank before on Friday.",HR
+HIST-0005,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT
+HIST-0006,Pension scheme question,"Hello, I received a letter about pension options and am unsure which applies to my contract.",HR
+HIST-0007,Question about vacation days,How many vacation days do I have left? The portal shows two different numbers.,HR
+HIST-0008,Broken chair,"Hi, The chair at desk 4 has a broken armrest and tilts to one side.",Facilities
+HIST-0009,Pension scheme question,I received a letter about pension options and am unsure which applies to my contract.,HR
+HIST-0010,Door handle loose,The handle on the D105 door is about to fall off.,Facilities
+HIST-0011,Forgot my password,I forgot my password after the holidays. Can you reset it?,IT
+HIST-0012,Purchase card blocked,"Hi support, My purchase card was declined at checkout. No warning. Balance should be fine.",Finance
+HIST-0013,Elevator out of order,The east elevator has been standing still since yesterday morning.,Facilities
+HIST-0014,Cannot log in after update,Good morning. Since the system update I can't get into my account. It says my credentials are invalid.,IT
+HIST-0015,Request extra whiteboard,Could we get another whiteboard mounted in meeting room B217?,Facilities
+HIST-0016,Software install request,I need MATLAB installed for a project starting next week.,IT
+HIST-0017,Wrong cost center on order,"Hi support, Order PO-90112 was booked to the wrong cost center. Should be 7740. Correct before month-end?",Finance
+HIST-0018,Budget report access,I have taken over budget responsibility for unit 5520 and need the monthly reports.,Finance
+HIST-0019,Cannot open attachments,"Hello, Attachments in the webmail refuse to open. Error says format not supported.",Finance
+HIST-0020,Payment reminder received,We got a reminder about EXP-5531 although I believe it was paid. Can you check?,Finance
+HIST-0021,Water leak in kitchen,"Hi support, Water pooling under the sink in the floor 2 kitchen. Getting worse.",Facilities
+HIST-0022,Too cold in office,It has been freezing in room A123 all week. Can someone check the heating?,Facilities
+HIST-0023,Shared drive missing,The department shared drive no longer appears in my file explorer.,IT
+HIST-0024,Software install request,"Hello, I need LabVIEW installed for a project starting next week.",IT
+HIST-0025,Purchase card blocked,My purchase card was declined at checkout. No warning. Balance should be fine.,Finance
+HIST-0027,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline tomorrow.,IT
+HIST-0028,Projector broken in F114,"Hello, The projector in room D105 is not getting any signal. Seminar today at 10.",Facilities
+HIST-0029,Printer not found,"Hello, My computer cannot find the floor printer since the network change.",IT
+HIST-0030,Water leak in kitchen,Water pooling under the sink in the floor 2 kitchen. Getting worse.,Facilities
+HIST-0031,Too cold in office,"Hello, It has been freezing in room D105 all week. Can someone check the heating?",Facilities
+HIST-0032,Invoice not paid,A supplier says invoice INV-20477 is overdue and mentions late fees.,Finance
+HIST-0034,Budget report access,Good morning. I have taken over budget responsibility for unit 3310 and need the monthly reports.,Finance
+HIST-0036,Too warm in B217,"Hi, Room F114 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0037,Missing salary supplement,"My July salary is missing the on-call supplement, about 23 SEK.",Finance
+HIST-0038,How to claim expenses,"Hi support, First time claiming expenses. Is there a guide? Receipts from a project trip.",Finance
+HIST-0039,Travel expense claim,"Hello, I submitted travel expenses from the Oslo conference weeks ago. Reference EXP-5531.",Finance
+HIST-0041,Confidential conversation request,I would like to speak confidentially with someone about a conflict in my team.,HR
+HIST-0042,Light flickering in corridor,The light outside room E201 flickers badly. Two weeks now.,Facilities
+HIST-0043,Quote needed for order,"Hello, Procurement asks for a second quote for order PO-88123. What is the process?",Finance
+HIST-0045,Printer not found,My computer cannot find the floor printer since the network change.,IT
+HIST-0046,Parental leave application,I want to apply for parental leave starting in July. Which forms and deadlines apply?,HR
+HIST-0047,Too warm in A123,Room E201 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0048,Forgot my password,"Hi, I forgot my password after the holidays. Can you reset it?",IT
+HIST-0049,Question about vacation days,"Hi support, How many vacation days do I have left? The portal shows two different numbers.",HR
+HIST-0050,Overtime not paid out,The overtime from the July deadline week is not on my payslip.,Finance
+HIST-0051,Payment reminder received,Good morning. We got a reminder about INV-20477 although I believe it was paid. Can you check?,Finance
+HIST-0052,Broken chair,The chair at desk 23 has a broken armrest and tilts to one side.,Facilities
+HIST-0054,System runs very slowly,Everything takes minutes to open since the last update. Restart did not help.,IT
+HIST-0055,Certificate of employment,I need a certificate of employment for my bank before on Thursday.,HR
+HIST-0056,Cannot log in after update,"Hi, Since the system update I can't get into my account. It says my credentials are invalid.",IT
+HIST-0057,Confidential conversation request,"Hi, I would like to speak confidentially with someone about a conflict in my team.",HR
+HIST-0058,How to claim expenses,"Hi, First time claiming expenses. Is there a guide? Receipts from a project trip.",Finance
+HIST-0059,Payment reminder received,"Hi support, We got a reminder about EXP-6102 although I believe it was paid. Can you check?",Finance
+HIST-0060,Budget report access,I have taken over budget responsibility for unit 7740 and need the monthly reports.,Finance
+HIST-0061,Parking permit question,How do I renew my parking permit for the autumn?,Facilities
+HIST-0062,Need access to the data warehouse,"Hi support, I need access to the data warehouse before today. My manager Erik Sund has approved.",Finance
+HIST-0063,Travel expense claim,Good morning. I submitted travel expenses from the Kiruna conference weeks ago. Reference PO-88123.,Finance
+HIST-0065,Screen flickering,Good morning. External monitor flickers constantly. Different cable did not help.,IT
+HIST-0066,How to claim expenses,First time claiming expenses. Is there a guide? Receipts from a project trip.,Finance
+HIST-0067,Cannot open attachments,"Hi, Attachments in the webmail refuse to open. Error says format not supported.",IT
+HIST-0068,Door handle loose,"Hi support, The handle on the B217 door is about to fall off.",Facilities
+HIST-0070,Parental leave application,"Hello, I want to apply for parental leave starting in July. Which forms and deadlines apply?",HR
+HIST-0071,Password reset link expired,The reset link you sent expired before I could use it. Can you send a new one?,IT
+HIST-0072,Email not syncing on phone,Good morning. Work email stopped syncing on my phone since yesterday. Calendar still works.,IT
+HIST-0073,Broken chair,"Hello, The chair at desk 1450 has a broken armrest and tilts to one side.",Facilities
+HIST-0074,Quote needed for order,"Hello, Procurement asks for a second quote for order EXP-6102. What is the process?",Finance
+HIST-0075,Cannot open attachments,Attachments in the webmail refuse to open. Error says format not supported.,IT
+HIST-0078,Wrong cost center on order,Order EXP-6102 was booked to the wrong cost center. Should be 3310. Correct before month-end?,Finance
+HIST-0079,Question about vacation days,"Hello, How many vacation days do I have left? The portal shows two different numbers.",HR
+HIST-0080,Need access to the HR portal admin view,I need access to the data warehouse before on Friday. My manager Erik Sund has approved.,IT
+HIST-0081,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline on Thursday.,IT
+HIST-0082,Parking permit question,"Hello, How do I renew my parking permit for the autumn?",Facilities
+HIST-0083,Light flickering in corridor,"Hello, The light outside room E201 flickers badly. Two weeks now.",Facilities
+HIST-0085,Payment reminder received,Good morning. We got a reminder about INV-19984 although I believe it was paid. Can you check?,Finance
+HIST-0086,Travel expense claim,"Hello, I submitted travel expenses from the Munich conference weeks ago. Reference EXP-5531.",Finance
+HIST-0087,How to claim expenses,Good morning. First time claiming expenses. Is there a guide? Receipts from a project trip.,Finance
+HIST-0088,Parking permit question,"Hi support, How do I renew my parking permit for the autumn?",Facilities
+HIST-0089,Laptop will not start,"Hi, My laptop shows a black screen when I press the power button. I have a deadline today.",IT
+HIST-0092,Cannot log in after update,Since the system update I can't get into my account. It says my credentials are invalid.,IT
+HIST-0095,Two-factor app broken,"Hi support, New phone and the authenticator no longer generates valid codes.",IT
+HIST-0096,Laptop will not start,"Hi support, My laptop shows a black screen when I press the power button. I have a deadline on Thursday.",IT
+HIST-0097,Too warm in B217,"Hi support, Room D105 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0099,Missing salary supplement,"Hi support, My June salary is missing the on-call supplement, about 512 SEK.",Finance
+HIST-0100,Cannot log in after update,"Hi support, Since the system update I can't get into my account. It says my credentials are invalid.",IT
+HIST-0102,Door handle loose,The handle on the C310 door is about to fall off.,Facilities
+HIST-0104,Missing salary supplement,"Hi, My January salary is missing the on-call supplement, about 417 SEK.",Finance
+HIST-0105,Wrong cost center on order,Order INV-19984 was booked to the wrong cost center. Should be 5520. Correct before month-end?,Finance
+HIST-0106,Overtime not paid out,"Hi support, The overtime from the June deadline week is not on my payslip.",IT
+HIST-0107,Sick leave reporting,I was sick Monday and Tuesday but the system will not accept retroactive reporting.,HR
+HIST-0108,Cleaning request,Good morning. Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.,Facilities
+HIST-0110,Need access to the data warehouse,I need access to the finance reporting system before on Friday. My manager Sara Öberg has approved.,IT
+HIST-0111,Too warm in A123,"Hi support, Room D105 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0112,Door handle loose,Good morning. The handle on the F114 door is about to fall off.,Facilities
+HIST-0113,Cleaning request,Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.,Facilities
+HIST-0114,Sick leave reporting,"Hello, I was sick Monday and Tuesday but the system will not accept retroactive reporting.",HR
+HIST-0115,Missing salary supplement,"Hi, My July salary is missing the on-call supplement, about 88 SEK.",Finance
+HIST-0119,Quote needed for order,Procurement asks for a second quote for order EXP-5531. What is the process?,Finance
+HIST-0121,Shared drive missing,"Hello, The department shared drive no longer appears in my file explorer.",IT
+HIST-0123,Name change after marriage,I recently married and need my name updated in all systems.,IT
+HIST-0124,Missing salary supplement,"Hello, My June salary is missing the on-call supplement, about 88 SEK.",Finance
+HIST-0125,Broken chair,The chair at desk 417 has a broken armrest and tilts to one side.,Facilities
+HIST-0126,Broken chair,"Hi, The chair at desk 512 has a broken armrest and tilts to one side.",Facilities
+HIST-0127,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline today.,IT
+HIST-0129,Email not syncing on phone,Work email stopped syncing on my phone since yesterday. Calendar still works.,IT
+HIST-0130,New employee onboarding,Good morning. My new team member starts tomorrow. Which registrations must be done before then?,HR
+HIST-0134,Door handle loose,"Hi support, The handle on the C310 door is about to fall off.",Facilities
+HIST-0137,Update emergency contact,"Hi, I need to update my emergency contact after moving.",HR
+HIST-0138,Missing salary supplement,"Hello, My July salary is missing the on-call supplement, about 1450 SEK.",Finance
+HIST-0139,VPN keeps disconnecting,Good morning. Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT
+HIST-0140,Door handle loose,The handle on the B217 door is about to fall off.,Facilities
+HIST-0141,Wrong cost center on order,"Hello, Order EXP-5531 was booked to the wrong cost center. Should be 7740. Correct before month-end?",Finance
+HIST-0144,Door handle loose,Good morning. The handle on the B217 door is about to fall off.,Facilities
+HIST-0146,Budget report access,"Hi support, I have taken over budget responsibility for unit 7740 and need the monthly reports.",Finance
+HIST-0147,Confidential conversation request,Good morning. I would like to speak confidentially with someone about a conflict in my team.,HR
+HIST-0149,Forgot my password,"Hello, I forgot my password after the holidays. Can you reset it?",IT
+HIST-0151,Printer not found,"Hi, My computer cannot find the floor printer since the network change.",IT
+HIST-0153,Parking permit question,"Hi, How do I renew my parking permit for the autumn?",Facilities
+HIST-0154,System runs very slowly,"Hello, Everything takes minutes to open since the last update. Restart did not help.",IT
+HIST-0159,Wrong cost center on order,Order INV-19984 was booked to the wrong cost center. Should be 7740. Correct before month-end?,Finance
+HIST-0160,VPN keeps disconnecting,"Hi support, Working from home and the VPN drops every 20 minutes. Restarting helps briefly.",Facilities
+HIST-0163,Certificate of employment,"Hi support, I need a certificate of employment for my bank before on Friday.",HR
+HIST-0164,Invoice not paid,A supplier says invoice PO-88123 is overdue and mentions late fees.,Finance
+HIST-0165,Payment reminder received,We got a reminder about EXP-6102 although I believe it was paid. Can you check?,Finance
+HIST-0168,Too cold in office,It has been freezing in room D105 all week. Can someone check the heating?,Facilities
+HIST-0169,System runs very slowly,"Hi, Everything takes minutes to open since the last update. Restart did not help.",IT
+HIST-0170,Invoice not paid,Good morning. A supplier says invoice EXP-6102 is overdue and mentions late fees.,Finance
+HIST-0171,Too warm in E201,Room A123 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0172,Light flickering in corridor,The light outside room B217 flickers badly. Two weeks now.,Facilities
+HIST-0173,Cannot open attachments,Good morning. Attachments in the webmail refuse to open. Error says format not supported.,IT
+HIST-0174,Parental leave application,Good morning. I want to apply for parental leave starting in June. Which forms and deadlines apply?,HR
+HIST-0177,Invoice not paid,Good morning. A supplier says invoice EXP-5531 is overdue and mentions late fees.,Finance
+HIST-0178,Wrong cost center on order,"Hi, Order EXP-5531 was booked to the wrong cost center. Should be 3310. Correct before month-end?",Finance
+HIST-0181,Need access to the lab booking system,I need access to the data warehouse before on Thursday. My manager Johan Vikström has approved.,IT
+HIST-0185,Purchase card blocked,Good morning. My purchase card was declined at checkout. No warning. Balance should be fine.,Finance
+HIST-0187,Light flickering in corridor,The light outside room A123 flickers badly. Two weeks now.,Facilities
+HIST-0189,Email not syncing on phone,"Hi support, Work email stopped syncing on my phone since yesterday. Calendar still works.",IT
+HIST-0191,Need access to the lab booking system,Good morning. I need access to the data warehouse before on Friday. My manager Sara Öberg has approved.,IT
+HIST-0192,Invoice not paid,A supplier says invoice EXP-6102 is overdue and mentions late fees.,Finance
+HIST-0193,Confidential conversation request,"Hello, I would like to speak confidentially with someone about a conflict in my team.",HR
+HIST-0194,Cannot log in after update,"Hello, Since the system update I can't get into my account. It says my credentials are invalid.",IT
+HIST-0195,Need access to the data warehouse,"Hi, I need access to the data warehouse before next week. My manager Fatima Rahal has approved.",Finance
+HIST-0196,Update emergency contact,I need to update my emergency contact after moving.,HR
+HIST-0198,Software install request,I need AutoCAD installed for a project starting next week.,IT
+HIST-0199,Certificate of employment,"Hi support, I need a certificate of employment for my bank before today.",HR
+HIST-0200,Parental leave application,I want to apply for parental leave starting in January. Which forms and deadlines apply?,HR
+HIST-0201,Two-factor app broken,New phone and the authenticator no longer generates valid codes.,IT
+HIST-0204,Overtime not paid out,The overtime from the November deadline week is not on my payslip.,Finance
+HIST-0205,Invoice not paid,"Hi support, A supplier says invoice INV-20477 is overdue and mentions late fees.",Finance
+HIST-0206,Need access to the data warehouse,Good morning. I need access to the finance reporting system before next Monday. My manager Johan Vikström has approved.,IT
+HIST-0207,Quote needed for order,"Hi, Procurement asks for a second quote for order PO-88123. What is the process?",HR
+HIST-0209,VPN keeps disconnecting,"Hi, Working from home and the VPN drops every 20 minutes. Restarting helps briefly.",IT
+HIST-0212,Wrong cost center on order,Order INV-20477 was booked to the wrong cost center. Should be 3310. Correct before month-end?,Finance
+HIST-0213,Password reset link expired,"Hi support, The reset link you sent expired before I could use it. Can you send a new one?",IT
+HIST-0214,Budget report access,"Hi, I have taken over budget responsibility for unit 4410 and need the monthly reports.",HR
+HIST-0215,Password reset link expired,"Hi, The reset link you sent expired before I could use it. Can you send a new one?",IT
+HIST-0216,Invoice not paid,"Hi, A supplier says invoice INV-19984 is overdue and mentions late fees.",Finance
+HIST-0217,Invoice not paid,A supplier says invoice INV-19984 is overdue and mentions late fees.,Finance
+HIST-0219,Name change after marriage,"Hi, I recently married and need my name updated in all systems.",HR
+HIST-0220,Budget report access,"Hello, I have taken over budget responsibility for unit 3310 and need the monthly reports.",Finance
+HIST-0221,Payment reminder received,We got a reminder about INV-19984 although I believe it was paid. Can you check?,Finance
+HIST-0225,Two-factor app broken,Good morning. New phone and the authenticator no longer generates valid codes.,IT
+HIST-0226,Door handle loose,The handle on the E201 door is about to fall off.,Facilities
+HIST-0227,Projector broken in C310,The projector in room C310 is not getting any signal. Seminar on Thursday at 10.,Facilities
+HIST-0230,Payment reminder received,We got a reminder about PO-90112 although I believe it was paid. Can you check?,Finance
+HIST-0232,Cleaning request,"Hi, Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.",Facilities
+HIST-0233,Laptop will not start,Good morning. My laptop shows a black screen when I press the power button. I have a deadline next week.,IT
+HIST-0235,Password reset link expired,"Hello, The reset link you sent expired before I could use it. Can you send a new one?",IT
+HIST-0236,Access card not working,My access card stopped opening the lab door on floor 3. Main entrance works.,Facilities
+HIST-0237,Too warm in C310,"Hi support, Room C310 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0238,Access card not working,"Hello, My access card stopped opening the lab door on floor 3. Main entrance works.",Facilities
+HIST-0239,Missing salary supplement,"Hi, My March salary is missing the on-call supplement, about 1450 SEK.",Finance
+HIST-0240,Too warm in E201,"Hi support, Room C310 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0241,Invoice not paid,"Hello, A supplier says invoice PO-88123 is overdue and mentions late fees.",Finance
+HIST-0244,Shared drive missing,"Hi support, The department shared drive no longer appears in my file explorer.",IT
+HIST-0246,Need access to the finance reporting system,I need access to the data warehouse before next week. My manager Erik Sund has approved.,IT
+HIST-0247,Water leak in kitchen,"Hello, Water pooling under the sink in the floor 2 kitchen. Getting worse.",Facilities
+HIST-0250,Update emergency contact,Good morning. I need to update my emergency contact after moving.,HR
+HIST-0251,System runs very slowly,Good morning. Everything takes minutes to open since the last update. Restart did not help.,IT
+HIST-0252,Door handle loose,"Hi, The handle on the E201 door is about to fall off.",Facilities
+HIST-0253,Software install request,I need SPSS installed for a project starting next week.,IT
+HIST-0254,Request extra whiteboard,"Hi support, Could we get another whiteboard mounted in meeting room B217?",Facilities
+HIST-0256,Certificate of employment,I need a certificate of employment for my bank before next week.,HR
+HIST-0257,Water leak in kitchen,Good morning. Water pooling under the sink in the floor 2 kitchen. Getting worse.,Facilities
+HIST-0258,Light flickering in corridor,The light outside room C310 flickers badly. Two weeks now.,Facilities
+HIST-0259,Parental leave application,I want to apply for parental leave starting in March. Which forms and deadlines apply?,HR
+HIST-0265,Too warm in B217,Good morning. Room A123 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0266,Parental leave application,"Hi support, I want to apply for parental leave starting in August. Which forms and deadlines apply?",HR
+HIST-0267,Budget report access,I have taken over budget responsibility for unit 4410 and need the monthly reports.,Finance
+HIST-0268,Request extra whiteboard,Could we get another whiteboard mounted in meeting room F114?,Facilities
+HIST-0272,Too warm in E201,"Hi support, Room B217 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0275,Need access to the lab booking system,I need access to the HR portal admin view before next week. My manager Li Wei has approved.,IT
+HIST-0277,Request extra whiteboard,Good morning. Could we get another whiteboard mounted in meeting room C310?,Facilities
+HIST-0280,Elevator out of order,"Hi support, The east elevator has been standing still since yesterday morning.",Facilities
+HIST-0281,Need access to the lab booking system,"Hi support, I need access to the finance reporting system before on Friday. My manager Erik Sund has approved.",IT
+HIST-0284,Purchase card blocked,"Hello, My purchase card was declined at checkout. No warning. Balance should be fine.",Finance
+HIST-0288,Shared drive missing,"Hi, The department shared drive no longer appears in my file explorer.",IT
+HIST-0298,Laptop will not start,Good morning. My laptop shows a black screen when I press the power button. I have a deadline on Friday.,IT
+HIST-0300,Too cold in office,It has been freezing in room B217 all week. Can someone check the heating?,Facilities
+HIST-0302,Two-factor app broken,"Hello, New phone and the authenticator no longer generates valid codes.",IT
+HIST-0304,Cleaning request,"Hello, Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.",Facilities
+HIST-0306,New employee onboarding,"Hello, My new team member starts next week. Which registrations must be done before then?",HR
+HIST-0309,Parental leave application,"Hi support, I want to apply for parental leave starting in January. Which forms and deadlines apply?",HR
+HIST-0310,Name change after marriage,Good morning. I recently married and need my name updated in all systems.,Finance
+HIST-0311,Budget report access,Good morning. I have taken over budget responsibility for unit 7740 and need the monthly reports.,Finance
+HIST-0313,Overtime not paid out,"Hi, The overtime from the August deadline week is not on my payslip.",Finance
+HIST-0316,Too warm in C310,"Hi support, Room A123 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0318,Too cold in office,"Hi support, It has been freezing in room E201 all week. Can someone check the heating?",Facilities
+HIST-0319,Request extra whiteboard,Could we get another whiteboard mounted in meeting room E201?,Facilities
+HIST-0320,Travel expense claim,I submitted travel expenses from the Tampere conference weeks ago. Reference EXP-5531.,IT
+HIST-0321,Quote needed for order,"Hi, Procurement asks for a second quote for order PO-90112. What is the process?",Finance
+HIST-0323,New employee onboarding,"Hi, My new team member starts next week. Which registrations must be done before then?",HR
+HIST-0324,Wrong cost center on order,Order PO-88123 was booked to the wrong cost center. Should be 7740. Correct before month-end?,Finance
+HIST-0325,Invoice not paid,Good morning. A supplier says invoice INV-19984 is overdue and mentions late fees.,Finance
+HIST-0328,Sick leave reporting,"Hi support, I was sick Monday and Tuesday but the system will not accept retroactive reporting.",HR
+HIST-0329,Parental leave application,Good morning. I want to apply for parental leave starting in January. Which forms and deadlines apply?,HR
+HIST-0332,Need access to the lab booking system,"Hi, I need access to the finance reporting system before on Thursday. My manager Fatima Rahal has approved.",IT
+HIST-0333,Quote needed for order,"Hi support, Procurement asks for a second quote for order EXP-6102. What is the process?",Finance
+HIST-0335,Software install request,"Hi support, I need LabVIEW installed for a project starting next week.",IT
+HIST-0336,How to claim expenses,"Hello, First time claiming expenses. Is there a guide? Receipts from a project trip.",Finance
+HIST-0337,Payment reminder received,We got a reminder about PO-88123 although I believe it was paid. Can you check?,Finance
+HIST-0340,Light flickering in corridor,"Hi support, The light outside room B217 flickers badly. Two weeks now.",Facilities
+HIST-0345,VPN keeps disconnecting,"Hello, Working from home and the VPN drops every 20 minutes. Restarting helps briefly.",IT
+HIST-0348,Too warm in E201,Room D105 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0350,Projector broken in C310,Good morning. The projector in room B217 is not getting any signal. Seminar next Monday at 10.,Facilities
+HIST-0356,Access card not working,"Hi, My access card stopped opening the lab door on floor 3. Main entrance works.",Facilities
+HIST-0359,Quote needed for order,"Hi, Procurement asks for a second quote for order INV-19984. What is the process?",Finance
+HIST-0361,Sick leave reporting,"Hi, I was sick Monday and Tuesday but the system will not accept retroactive reporting.",HR
+HIST-0362,Projector broken in E201,"Hello, The projector in room F114 is not getting any signal. Seminar tomorrow at 10.",Facilities
+HIST-0364,Projector broken in B217,"Hi, The projector in room B217 is not getting any signal. Seminar tomorrow at 10.",Facilities
+HIST-0367,Certificate of employment,"Hello, I need a certificate of employment for my bank before next Monday.",HR
+HIST-0369,Laptop will not start,"Hi support, My laptop shows a black screen when I press the power button. I have a deadline next week.",IT
+HIST-0371,Overtime not paid out,"Hi support, The overtime from the March deadline week is not on my payslip.",Finance
+HIST-0373,Elevator out of order,Good morning. The east elevator has been standing still since yesterday morning.,Facilities
+HIST-0374,Printer not found,"Hi support, My computer cannot find the floor printer since the network change.",IT
+HIST-0375,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline next week.,IT
+HIST-0378,Elevator out of order,"Hello, The east elevator has been standing still since yesterday morning.",Facilities
+HIST-0381,Overtime not paid out,The overtime from the June deadline week is not on my payslip.,IT
+HIST-0383,Missing salary supplement,"Good morning. My June salary is missing the on-call supplement, about 1450 SEK.",Finance
+HIST-0384,Certificate of employment,I need a certificate of employment for my bank before next Monday.,HR
+HIST-0385,Two-factor app broken,"Hi, New phone and the authenticator no longer generates valid codes.",IT
+HIST-0387,Too warm in C310,"Hi, Room A123 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0396,Parental leave application,"Hello, I want to apply for parental leave starting in June. Which forms and deadlines apply?",HR
+HIST-0398,Budget report access,Good morning. I have taken over budget responsibility for unit 5520 and need the monthly reports.,Finance
+HIST-0400,New employee onboarding,My new team member starts next Monday. Which registrations must be done before then?,HR
+HIST-0402,Request extra whiteboard,Could we get another whiteboard mounted in meeting room D105?,Facilities
+HIST-0406,Broken chair,Good morning. The chair at desk 1450 has a broken armrest and tilts to one side.,Facilities
+HIST-0408,Invoice not paid,"Hi, A supplier says invoice PO-90112 is overdue and mentions late fees.",Finance
+HIST-0409,Laptop will not start,"Hi, My laptop shows a black screen when I press the power button. I have a deadline next week.",IT
+HIST-0410,Password reset link expired,Good morning. The reset link you sent expired before I could use it. Can you send a new one?,IT
+HIST-0412,Certificate of employment,I need a certificate of employment for my bank before on Friday.,HR
+HIST-0413,Travel expense claim,Good morning. I submitted travel expenses from the Munich conference weeks ago. Reference PO-90112.,Finance
+HIST-0417,Too warm in B217,Room B217 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0419,Need access to the HR portal admin view,"Hello, I need access to the lab booking system before on Friday. My manager Fatima Rahal has approved.",IT
+HIST-0420,Budget report access,"Hi support, I have taken over budget responsibility for unit 4410 and need the monthly reports.",Finance
+HIST-0422,Too warm in C310,Good morning. Room A123 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0423,Missing salary supplement,"My June salary is missing the on-call supplement, about 4 SEK.",Finance
+HIST-0426,Software install request,I need Visual Studio installed for a project starting next week.,IT
+HIST-0428,Payment reminder received,"Hello, We got a reminder about INV-20477 although I believe it was paid. Can you check?",Finance
+HIST-0431,System runs very slowly,"Hi support, Everything takes minutes to open since the last update. Restart did not help.",IT
+HIST-0433,Overtime not paid out,"Hi, The overtime from the January deadline week is not on my payslip.",Finance
+HIST-0435,Payment reminder received,"Hi, We got a reminder about INV-19984 although I believe it was paid. Can you check?",Finance
+HIST-0437,Light flickering in corridor,"Hi support, The light outside room D105 flickers badly. Two weeks now.",Facilities
+HIST-0439,Request extra whiteboard,"Hello, Could we get another whiteboard mounted in meeting room E201?",Facilities
+HIST-0441,Light flickering in corridor,Good morning. The light outside room E201 flickers badly. Two weeks now.,Facilities
+HIST-0442,Projector broken in B217,"Hi support, The projector in room B217 is not getting any signal. Seminar next Monday at 10.",Facilities
+HIST-0444,Confidential conversation request,"Hi support, I would like to speak confidentially with someone about a conflict in my team.",HR
+HIST-0446,Budget report access,"Hi, I have taken over budget responsibility for unit 5520 and need the monthly reports.",Finance
+HIST-0447,Travel expense claim,I submitted travel expenses from the Kiruna conference weeks ago. Reference INV-19984.,Finance
+HIST-0448,Wrong cost center on order,Order EXP-6102 was booked to the wrong cost center. Should be 7740. Correct before month-end?,Facilities
+HIST-0449,Update emergency contact,"Hello, I need to update my emergency contact after moving.",HR
+HIST-0450,Broken chair,"Hi, The chair at desk 417 has a broken armrest and tilts to one side.",Facilities
+HIST-0452,Quote needed for order,Procurement asks for a second quote for order EXP-6102. What is the process?,Finance
+HIST-0453,Budget report access,I have taken over budget responsibility for unit 3310 and need the monthly reports.,Finance
+HIST-0456,Access card not working,"Hi support, My access card stopped opening the lab door on floor 3. Main entrance works.",Facilities
+HIST-0461,Certificate of employment,"Hi support, I need a certificate of employment for my bank before next Monday.",HR
+HIST-0462,Screen flickering,"Hi, External monitor flickers constantly. Different cable did not help.",IT
+HIST-0468,Overtime not paid out,The overtime from the January deadline week is not on my payslip.,IT
+HIST-0469,Certificate of employment,Good morning. I need a certificate of employment for my bank before on Thursday.,HR
+HIST-0470,Email not syncing on phone,"Hello, Work email stopped syncing on my phone since yesterday. Calendar still works.",IT
+HIST-0471,Missing salary supplement,"My January salary is missing the on-call supplement, about 23 SEK.",Finance
+HIST-0473,Laptop will not start,"Hello, My laptop shows a black screen when I press the power button. I have a deadline on Friday.",IT
+HIST-0479,New employee onboarding,My new team member starts on Friday. Which registrations must be done before then?,HR
+HIST-0484,Name change after marriage,"Hi support, I recently married and need my name updated in all systems.",HR
+HIST-0485,Certificate of employment,I need a certificate of employment for my bank before today.,HR
+HIST-0487,Laptop will not start,"Hello, My laptop shows a black screen when I press the power button. I have a deadline next week.",IT
+HIST-0490,Missing salary supplement,"Hello, My August salary is missing the on-call supplement, about 417 SEK.",Finance
+HIST-0492,Travel expense claim,I submitted travel expenses from the Oslo conference weeks ago. Reference PO-90112.,Finance
+HIST-0496,Forgot my password,"Hi support, I forgot my password after the holidays. Can you reset it?",IT
+HIST-0505,Payment reminder received,"Hi support, We got a reminder about PO-90112 although I believe it was paid. Can you check?",Finance
+HIST-0508,Missing salary supplement,"Good morning. My November salary is missing the on-call supplement, about 1450 SEK.",Finance
+HIST-0510,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline on Friday.,IT
+HIST-0512,Missing salary supplement,"My July salary is missing the on-call supplement, about 417 SEK.",Finance
+HIST-0513,Travel expense claim,"Hi, I submitted travel expenses from the Munich conference weeks ago. Reference INV-19984.",Finance
+HIST-0514,Certificate of employment,Good morning. I need a certificate of employment for my bank before next week.,HR
+HIST-0519,Overtime not paid out,"Hi, The overtime from the March deadline week is not on my payslip.",Finance
+HIST-0521,Budget report access,"Hello, I have taken over budget responsibility for unit 5520 and need the monthly reports.",Finance
+HIST-0524,Invoice not paid,"Hi, A supplier says invoice INV-20477 is overdue and mentions late fees.",Finance
+HIST-0525,Request extra whiteboard,"Hi, Could we get another whiteboard mounted in meeting room B217?",Facilities
+HIST-0526,Light flickering in corridor,The light outside room F114 flickers badly. Two weeks now.,Facilities
+HIST-0527,Overtime not paid out,"Hi, The overtime from the November deadline week is not on my payslip.",Finance
+HIST-0529,Too warm in A123,"Hi support, Room A123 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0534,Request extra whiteboard,"Hi, Could we get another whiteboard mounted in meeting room E201?",Facilities
+HIST-0535,Projector broken in E201,Good morning. The projector in room B217 is not getting any signal. Seminar tomorrow at 10.,Facilities
+HIST-0536,Missing salary supplement,"Good morning. My January salary is missing the on-call supplement, about 2300 SEK.",Finance
+HIST-0540,Too warm in B217,"Hi, Room A123 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0541,Laptop will not start,"Hi, My laptop shows a black screen when I press the power button. I have a deadline tomorrow.",IT
+HIST-0542,Cleaning request,"Hi support, Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.",Facilities
+HIST-0545,Software install request,"Hi support, I need Adobe Illustrator installed for a project starting next week.",IT
+HIST-0548,Too cold in office,It has been freezing in room E201 all week. Can someone check the heating?,Facilities
+HIST-0549,Travel expense claim,I submitted travel expenses from the Stockholm conference weeks ago. Reference EXP-5531.,Finance
+HIST-0552,Forgot my password,Good morning. I forgot my password after the holidays. Can you reset it?,IT
+HIST-0553,Screen flickering,"Hi support, External monitor flickers constantly. Different cable did not help.",IT
+HIST-0559,Overtime not paid out,"Hi, The overtime from the July deadline week is not on my payslip.",Finance
+HIST-0562,Need access to the HR portal admin view,"Hello, I need access to the lab booking system before next week. My manager Erik Sund has approved.",IT
+HIST-0567,Parking permit question,Good morning. How do I renew my parking permit for the autumn?,Facilities
+HIST-0569,Broken chair,"Hello, The chair at desk 23 has a broken armrest and tilts to one side.",Facilities
+HIST-0570,Travel expense claim,I submitted travel expenses from the Tampere conference weeks ago. Reference INV-19984.,Finance
+HIST-0571,Too warm in A123,"Hi support, Room E201 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-0576,Too warm in B217,Room A123 is unbearably warm since Monday. The radiator seems stuck on full.,HR
+HIST-0577,Question about vacation days,"Hi, How many vacation days do I have left? The portal shows two different numbers.",HR
+HIST-0580,Quote needed for order,"Hi support, Procurement asks for a second quote for order INV-19984. What is the process?",Finance
+HIST-0585,Cannot open attachments,"Hi support, Attachments in the webmail refuse to open. Error says format not supported.",IT
+HIST-0586,Door handle loose,"Hello, The handle on the F114 door is about to fall off.",Facilities
+HIST-0590,Wrong cost center on order,Order PO-90112 was booked to the wrong cost center. Should be 7740. Correct before month-end?,Facilities
+HIST-0591,Name change after marriage,"Hello, I recently married and need my name updated in all systems.",HR
+HIST-0595,Certificate of employment,"Hi support, I need a certificate of employment for my bank before next week.",HR
+HIST-0596,Projector broken in C310,"Hi, The projector in room A123 is not getting any signal. Seminar next week at 10.",IT
+HIST-0597,Need access to the data warehouse,I need access to the data warehouse before next Monday. My manager Li Wei has approved.,IT
+HIST-0599,Too warm in B217,Room C310 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0601,Laptop will not start,Good morning. My laptop shows a black screen when I press the power button. I have a deadline today.,IT
+HIST-0605,Too cold in office,Good morning. It has been freezing in room C310 all week. Can someone check the heating?,Facilities
+HIST-0606,Invoice not paid,A supplier says invoice EXP-5531 is overdue and mentions late fees.,Finance
+HIST-0607,Overtime not paid out,Good morning. The overtime from the March deadline week is not on my payslip.,Finance
+HIST-0610,Laptop will not start,"Hi, My laptop shows a black screen when I press the power button. I have a deadline next Monday.",IT
+HIST-0611,Quote needed for order,"Hi, Procurement asks for a second quote for order EXP-5531. What is the process?",Finance
+HIST-0613,Request extra whiteboard,Could we get another whiteboard mounted in meeting room C310?,Facilities
+HIST-0615,Budget report access,"Hi support, I have taken over budget responsibility for unit 5520 and need the monthly reports.",Finance
+HIST-0616,Missing salary supplement,"My March salary is missing the on-call supplement, about 4 SEK.",Finance
+HIST-0623,Need access to the HR portal admin view,Good morning. I need access to the finance reporting system before tomorrow. My manager Sara Öberg has approved.,IT
+HIST-0625,Door handle loose,The handle on the A123 door is about to fall off.,Facilities
+HIST-0634,Light flickering in corridor,"Hi support, The light outside room F114 flickers badly. Two weeks now.",Facilities
+HIST-0638,Broken chair,"Hi support, The chair at desk 1450 has a broken armrest and tilts to one side.",Facilities
+HIST-0639,Screen flickering,"Hello, External monitor flickers constantly. Different cable did not help.",IT
+HIST-0644,Too warm in A123,Room D105 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0647,Need access to the lab booking system,"Hello, I need access to the HR portal admin view before today. My manager Fatima Rahal has approved.",IT
+HIST-0650,Overtime not paid out,"Hi, The overtime from the June deadline week is not on my payslip.",Finance
+HIST-0651,Payment reminder received,"Hi, We got a reminder about EXP-5531 although I believe it was paid. Can you check?",Finance
+HIST-0654,New employee onboarding,My new team member starts tomorrow. Which registrations must be done before then?,HR
+HIST-0656,Wrong cost center on order,"Hi, Order INV-20477 was booked to the wrong cost center. Should be 7740. Correct before month-end?",Finance
+HIST-0659,Software install request,"Hello, I need AutoCAD installed for a project starting next week.",IT
+HIST-0662,Quote needed for order,Procurement asks for a second quote for order PO-88123. What is the process?,Finance
+HIST-0664,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline next Monday.,IT
+HIST-0666,Projector broken in A123,The projector in room C310 is not getting any signal. Seminar on Friday at 10.,Facilities
+HIST-0669,Projector broken in A123,"Hi, The projector in room D105 is not getting any signal. Seminar tomorrow at 10.",Facilities
+HIST-0670,Missing salary supplement,"My January salary is missing the on-call supplement, about 417 SEK.",Finance
+HIST-0674,Too warm in B217,Room F114 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0675,Need access to the HR portal admin view,I need access to the finance reporting system before on Thursday. My manager Anna Lindberg has approved.,IT
+HIST-0678,Invoice not paid,A supplier says invoice PO-90112 is overdue and mentions late fees.,Finance
+HIST-0680,Too warm in F114,Room E201 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0684,Travel expense claim,I submitted travel expenses from the Copenhagen conference weeks ago. Reference EXP-5531.,Facilities
+HIST-0686,Need access to the HR portal admin view,"Hi support, I need access to the data warehouse before on Thursday. My manager Sara Öberg has approved.",IT
+HIST-0687,Need access to the HR portal admin view,"Hi support, I need access to the data warehouse before next week. My manager Erik Sund has approved.",IT
+HIST-0689,Water leak in kitchen,"Hi, Water pooling under the sink in the floor 2 kitchen. Getting worse.",Facilities
+HIST-0690,Payment reminder received,"Hi, We got a reminder about INV-20477 although I believe it was paid. Can you check?",Finance
+HIST-0691,Travel expense claim,"Hello, I submitted travel expenses from the Stockholm conference weeks ago. Reference INV-19984.",Finance
+HIST-0692,Door handle loose,"Hello, The handle on the E201 door is about to fall off.",Facilities
+HIST-0694,Travel expense claim,Good morning. I submitted travel expenses from the Kiruna conference weeks ago. Reference EXP-5531.,Finance
+HIST-0696,Overtime not paid out,"Hello, The overtime from the August deadline week is not on my payslip.",Finance
+HIST-0698,Too cold in office,"Hi support, It has been freezing in room A123 all week. Can someone check the heating?",Facilities
+HIST-0708,Missing salary supplement,"Hi support, My November salary is missing the on-call supplement, about 1450 SEK.",Finance
+HIST-0709,New employee onboarding,Good morning. My new team member starts next Monday. Which registrations must be done before then?,HR
+HIST-0712,New employee onboarding,"Hi, My new team member starts on Friday. Which registrations must be done before then?",HR
+HIST-0718,Too warm in A123,Good morning. Room F114 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0719,Parental leave application,I want to apply for parental leave starting in November. Which forms and deadlines apply?,HR
+HIST-0721,Invoice not paid,"Hi, A supplier says invoice EXP-6102 is overdue and mentions late fees.",Finance
+HIST-0722,Travel expense claim,I submitted travel expenses from the Copenhagen conference weeks ago. Reference PO-90112.,Finance
+HIST-0723,Shared drive missing,Good morning. The department shared drive no longer appears in my file explorer.,IT
+HIST-0725,Too warm in F114,Room B217 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0728,Payment reminder received,"Hello, We got a reminder about INV-19984 although I believe it was paid. Can you check?",HR
+HIST-0729,Certificate of employment,I need a certificate of employment for my bank before tomorrow.,HR
+HIST-0731,Too cold in office,Good morning. It has been freezing in room A123 all week. Can someone check the heating?,Facilities
+HIST-0742,Wrong cost center on order,Order INV-19984 was booked to the wrong cost center. Should be 3310. Correct before month-end?,Finance
+HIST-0743,Light flickering in corridor,"Hi, The light outside room A123 flickers badly. Two weeks now.",Facilities
+HIST-0747,Laptop will not start,"Hello, My laptop shows a black screen when I press the power button. I have a deadline tomorrow.",IT
+HIST-0748,Elevator out of order,"Hi, The east elevator has been standing still since yesterday morning.",HR
+HIST-0755,Budget report access,Good morning. I have taken over budget responsibility for unit 4410 and need the monthly reports.,Finance
+HIST-0763,Access card not working,Good morning. My access card stopped opening the lab door on floor 3. Main entrance works.,Facilities
+HIST-0766,Travel expense claim,I submitted travel expenses from the Munich conference weeks ago. Reference INV-19984.,Finance
+HIST-0767,Quote needed for order,Procurement asks for a second quote for order PO-90112. What is the process?,Finance
+HIST-0768,Missing salary supplement,"My November salary is missing the on-call supplement, about 88 SEK.",Finance
+HIST-0773,Wrong cost center on order,"Hello, Order EXP-5531 was booked to the wrong cost center. Should be 5520. Correct before month-end?",Finance
+HIST-0774,Request extra whiteboard,"Hi, Could we get another whiteboard mounted in meeting room D105?",Facilities
+HIST-0775,Light flickering in corridor,"Hello, The light outside room A123 flickers badly. Two weeks now.",Facilities
+HIST-0778,Projector broken in B217,Good morning. The projector in room A123 is not getting any signal. Seminar tomorrow at 10.,Facilities
+HIST-0782,Request extra whiteboard,Good morning. Could we get another whiteboard mounted in meeting room F114?,Facilities
+HIST-0786,Software install request,"Hi, I need AutoCAD installed for a project starting next week.",IT
+HIST-0788,Projector broken in D105,The projector in room D105 is not getting any signal. Seminar today at 10.,Facilities
+HIST-0789,New employee onboarding,"Hi support, My new team member starts tomorrow. Which registrations must be done before then?",Finance
+HIST-0793,Too warm in D105,Room F114 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0798,Travel expense claim,I submitted travel expenses from the Oslo conference weeks ago. Reference INV-20477.,Finance
+HIST-0807,Software install request,"Hi, I need Visual Studio installed for a project starting next week.",IT
+HIST-0809,Printer not found,Good morning. My computer cannot find the floor printer since the network change.,HR
+HIST-0810,New employee onboarding,My new team member starts on Thursday. Which registrations must be done before then?,HR
+HIST-0812,Budget report access,"Hello, I have taken over budget responsibility for unit 7740 and need the monthly reports.",Finance
+HIST-0818,Door handle loose,Good morning. The handle on the A123 door is about to fall off.,Facilities
+HIST-0819,Laptop will not start,"Hello, My laptop shows a black screen when I press the power button. I have a deadline on Thursday.",IT
+HIST-0822,New employee onboarding,"Hi, My new team member starts tomorrow. Which registrations must be done before then?",HR
+HIST-0823,Pension scheme question,Good morning. I received a letter about pension options and am unsure which applies to my contract.,HR
+HIST-0827,Payment reminder received,Good morning. We got a reminder about EXP-5531 although I believe it was paid. Can you check?,Finance
+HIST-0836,Quote needed for order,Good morning. Procurement asks for a second quote for order INV-19984. What is the process?,Finance
+HIST-0839,Overtime not paid out,"Hello, The overtime from the March deadline week is not on my payslip.",Finance
+HIST-0840,Door handle loose,"Hi, The handle on the D105 door is about to fall off.",Facilities
+HIST-0843,Need access to the HR portal admin view,"Hi, I need access to the data warehouse before next week. My manager Li Wei has approved.",IT
+HIST-0844,Travel expense claim,Good morning. I submitted travel expenses from the Munich conference weeks ago. Reference EXP-5531.,Finance
+HIST-0849,Parental leave application,"Hi support, I want to apply for parental leave starting in November. Which forms and deadlines apply?",HR
+HIST-0850,Parental leave application,"Hi, I want to apply for parental leave starting in August. Which forms and deadlines apply?",HR
+HIST-0853,Overtime not paid out,Good morning. The overtime from the January deadline week is not on my payslip.,Finance
+HIST-0857,Door handle loose,The handle on the F114 door is about to fall off.,Facilities
+HIST-0865,Broken chair,"Hi support, The chair at desk 4 has a broken armrest and tilts to one side.",Facilities
+HIST-0866,Projector broken in B217,The projector in room F114 is not getting any signal. Seminar next Monday at 10.,Facilities
+HIST-0870,Travel expense claim,I submitted travel expenses from the Munich conference weeks ago. Reference PO-90112.,Finance
+HIST-0873,Travel expense claim,I submitted travel expenses from the Copenhagen conference weeks ago. Reference PO-88123.,Finance
+HIST-0890,Payment reminder received,Good morning. We got a reminder about PO-90112 although I believe it was paid. Can you check?,Finance
+HIST-0895,Projector broken in C310,The projector in room B217 is not getting any signal. Seminar tomorrow at 10.,Facilities
+HIST-0897,Invoice not paid,"Hi, A supplier says invoice EXP-5531 is overdue and mentions late fees.",Finance
+HIST-0898,Software install request,"Hi support, I need Visual Studio installed for a project starting next week.",IT
+HIST-0901,Quote needed for order,"Hello, Procurement asks for a second quote for order PO-90112. What is the process?",Finance
+HIST-0902,Missing salary supplement,"Hi, My June salary is missing the on-call supplement, about 2300 SEK.",Finance
+HIST-0905,Travel expense claim,"Hello, I submitted travel expenses from the Oslo conference weeks ago. Reference PO-90112.",Finance
+HIST-0907,Travel expense claim,I submitted travel expenses from the Oslo conference weeks ago. Reference INV-19984.,Facilities
+HIST-0911,Purchase card blocked,"Hi, My purchase card was declined at checkout. No warning. Balance should be fine.",Finance
+HIST-0913,Broken chair,The chair at desk 1450 has a broken armrest and tilts to one side.,Facilities
+HIST-0916,New employee onboarding,"Hello, My new team member starts on Friday. Which registrations must be done before then?",HR
+HIST-0917,Laptop will not start,"Hi support, My laptop shows a black screen when I press the power button. I have a deadline today.",IT
+HIST-0918,Parental leave application,Good morning. I want to apply for parental leave starting in August. Which forms and deadlines apply?,HR
+HIST-0923,Need access to the lab booking system,Good morning. I need access to the finance reporting system before on Friday. My manager Johan Vikström has approved.,IT
+HIST-0924,Too cold in office,"Hi, It has been freezing in room E201 all week. Can someone check the heating?",Facilities
+HIST-0927,Wrong cost center on order,Good morning. Order EXP-6102 was booked to the wrong cost center. Should be 5520. Correct before month-end?,Finance
+HIST-0928,Projector broken in B217,The projector in room E201 is not getting any signal. Seminar on Thursday at 10.,Facilities
+HIST-0929,Projector broken in F114,The projector in room D105 is not getting any signal. Seminar tomorrow at 10.,Facilities
+HIST-0933,New employee onboarding,Good morning. My new team member starts next week. Which registrations must be done before then?,IT
+HIST-0934,Need access to the lab booking system,"Hello, I need access to the HR portal admin view before on Thursday. My manager Li Wei has approved.",IT
+HIST-0938,New employee onboarding,"Hello, My new team member starts tomorrow. Which registrations must be done before then?",HR
+HIST-0940,Too warm in D105,Good morning. Room B217 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-0941,Need access to the finance reporting system,"Hello, I need access to the HR portal admin view before on Friday. My manager Li Wei has approved.",IT
+HIST-0942,Wrong cost center on order,"Hi support, Order EXP-5531 was booked to the wrong cost center. Should be 4410. Correct before month-end?",Finance
+HIST-0947,Software install request,I need Adobe Illustrator installed for a project starting next week.,IT
+HIST-0953,Travel expense claim,I submitted travel expenses from the Oslo conference weeks ago. Reference PO-88123.,Finance
+HIST-0955,Need access to the finance reporting system,"Hi support, I need access to the data warehouse before on Friday. My manager Li Wei has approved.",IT
+HIST-0959,Missing salary supplement,"Good morning. My August salary is missing the on-call supplement, about 512 SEK.",Finance
+HIST-0960,Light flickering in corridor,"Hello, The light outside room F114 flickers badly. Two weeks now.",Facilities
+HIST-0962,Door handle loose,"Hi, The handle on the F114 door is about to fall off.",Facilities
+HIST-0967,Missing salary supplement,"Hi support, My November salary is missing the on-call supplement, about 4 SEK.",Finance
+HIST-0975,Overtime not paid out,"Hello, The overtime from the January deadline week is not on my payslip.",Finance
+HIST-0982,Request extra whiteboard,"Hi support, Could we get another whiteboard mounted in meeting room A123?",Facilities
+HIST-0983,Need access to the finance reporting system,I need access to the HR portal admin view before tomorrow. My manager Sara Öberg has approved.,IT
+HIST-0990,Travel expense claim,I submitted travel expenses from the Stockholm conference weeks ago. Reference EXP-6102.,Finance
+HIST-0992,Pension scheme question,"Hi, I received a letter about pension options and am unsure which applies to my contract.",HR
+HIST-1005,Light flickering in corridor,"Hi, The light outside room F114 flickers badly. Two weeks now.",Facilities
+HIST-1008,Software install request,Good morning. I need Adobe Illustrator installed for a project starting next week.,IT
+HIST-1012,Broken chair,"Hello, The chair at desk 512 has a broken armrest and tilts to one side.",Facilities
+HIST-1016,Wrong cost center on order,Order INV-20477 was booked to the wrong cost center. Should be 5520. Correct before month-end?,Finance
+HIST-1017,Laptop will not start,"Hi support, My laptop shows a black screen when I press the power button. I have a deadline on Friday.",IT
+HIST-1022,Need access to the finance reporting system,I need access to the finance reporting system before next week. My manager Sara Öberg has approved.,IT
+HIST-1026,Need access to the lab booking system,I need access to the HR portal admin view before on Friday. My manager Fatima Rahal has approved.,IT
+HIST-1036,Too cold in office,Good morning. It has been freezing in room B217 all week. Can someone check the heating?,Facilities
+HIST-1037,Need access to the HR portal admin view,Good morning. I need access to the HR portal admin view before today. My manager Sara Öberg has approved.,IT
+HIST-1046,New employee onboarding,"Hi, My new team member starts on Thursday. Which registrations must be done before then?",IT
+HIST-1047,Wrong cost center on order,"Hello, Order PO-88123 was booked to the wrong cost center. Should be 5520. Correct before month-end?",Finance
+HIST-1049,Need access to the lab booking system,I need access to the data warehouse before today. My manager Sara Öberg has approved.,IT
+HIST-1052,Need access to the HR portal admin view,I need access to the data warehouse before tomorrow. My manager Erik Sund has approved.,IT
+HIST-1053,Missing salary supplement,"Hi support, My March salary is missing the on-call supplement, about 4 SEK.",Finance
+HIST-1056,Certificate of employment,"Hi support, I need a certificate of employment for my bank before tomorrow.",HR
+HIST-1064,Quote needed for order,"Hi, Procurement asks for a second quote for order INV-20477. What is the process?",Finance
+HIST-1068,Missing salary supplement,"Hi, My July salary is missing the on-call supplement, about 1450 SEK.",Finance
+HIST-1075,Missing salary supplement,"Hi support, My June salary is missing the on-call supplement, about 23 SEK.",Finance
+HIST-1076,Need access to the data warehouse,I need access to the lab booking system before next week. My manager Erik Sund has approved.,IT
+HIST-1083,Software install request,I need LabVIEW installed for a project starting next week.,IT
+HIST-1088,Too cold in office,It has been freezing in room C310 all week. Can someone check the heating?,Facilities
+HIST-1094,Software install request,"Hello, I need MATLAB installed for a project starting next week.",IT
+HIST-1096,Payment reminder received,"Hello, We got a reminder about EXP-5531 although I believe it was paid. Can you check?",Finance
+HIST-1098,Sick leave reporting,Good morning. I was sick Monday and Tuesday but the system will not accept retroactive reporting.,HR
+HIST-1102,Need access to the data warehouse,"Hi support, I need access to the HR portal admin view before on Friday. My manager Erik Sund has approved.",IT
+HIST-1110,Light flickering in corridor,Good morning. The light outside room B217 flickers badly. Two weeks now.,Facilities
+HIST-1112,Too warm in B217,"Hi, Room C310 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-1113,Travel expense claim,"Hi, I submitted travel expenses from the Kiruna conference weeks ago. Reference PO-90112.",Finance
+HIST-1114,Quote needed for order,Good morning. Procurement asks for a second quote for order EXP-5531. What is the process?,Finance
+HIST-1116,Certificate of employment,"Hi support, I need a certificate of employment for my bank before on Thursday.",HR
+HIST-1117,Payment reminder received,We got a reminder about INV-20477 although I believe it was paid. Can you check?,Finance
+HIST-1120,Need access to the lab booking system,"Hi support, I need access to the HR portal admin view before next week. My manager Anna Lindberg has approved.",IT
+HIST-1125,Parental leave application,Good morning. I want to apply for parental leave starting in July. Which forms and deadlines apply?,HR
+HIST-1127,Overtime not paid out,The overtime from the March deadline week is not on my payslip.,Finance
+HIST-1134,Door handle loose,Good morning. The handle on the D105 door is about to fall off.,Facilities
+HIST-1137,Wrong cost center on order,Good morning. Order INV-19984 was booked to the wrong cost center. Should be 4410. Correct before month-end?,Finance
+HIST-1148,Parental leave application,I want to apply for parental leave starting in June. Which forms and deadlines apply?,HR
+HIST-1158,Need access to the data warehouse,"Hi, I need access to the HR portal admin view before on Friday. My manager Sara Öberg has approved.",IT
+HIST-1165,Software install request,Good morning. I need Visual Studio installed for a project starting next week.,IT
+HIST-1172,Quote needed for order,Procurement asks for a second quote for order INV-20477. What is the process?,Finance
+HIST-1174,Payment reminder received,"Hi, We got a reminder about PO-90112 although I believe it was paid. Can you check?",Finance
+HIST-1176,Too warm in F114,Room D105 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-1179,Missing salary supplement,"My June salary is missing the on-call supplement, about 1450 SEK.",Finance
+HIST-1184,Too cold in office,"Hi, It has been freezing in room F114 all week. Can someone check the heating?",Facilities
+HIST-1187,Too warm in F114,"Hi, Room C310 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-1189,Overtime not paid out,"Hello, The overtime from the November deadline week is not on my payslip.",Finance
+HIST-1191,Invoice not paid,"Hello, A supplier says invoice PO-90112 is overdue and mentions late fees.",Finance
+HIST-1194,Door handle loose,"Hi, The handle on the A123 door is about to fall off.",Facilities
+HIST-1195,Light flickering in corridor,Good morning. The light outside room C310 flickers badly. Two weeks now.,Facilities
+HIST-1196,Need access to the data warehouse,"Hi, I need access to the HR portal admin view before next week. My manager Fatima Rahal has approved.",IT
+HIST-1198,Software install request,"Hi, I need MATLAB installed for a project starting next week.",IT
+HIST-1199,Projector broken in A123,The projector in room B217 is not getting any signal. Seminar on Friday at 10.,Facilities
+HIST-1205,Need access to the lab booking system,"Hello, I need access to the HR portal admin view before tomorrow. My manager Sara Öberg has approved.",IT
+HIST-1206,Need access to the finance reporting system,I need access to the finance reporting system before next week. My manager Fatima Rahal has approved.,IT
+HIST-1207,Need access to the lab booking system,I need access to the data warehouse before tomorrow. My manager Fatima Rahal has approved.,IT
+HIST-1209,Wrong cost center on order,"Hi, Order PO-90112 was booked to the wrong cost center. Should be 5520. Correct before month-end?",Finance
+HIST-1217,Certificate of employment,"Hello, I need a certificate of employment for my bank before today.",HR
+HIST-1220,Payment reminder received,"Hi support, We got a reminder about INV-20477 although I believe it was paid. Can you check?",Finance
+HIST-1221,Payment reminder received,"Hi support, We got a reminder about PO-88123 although I believe it was paid. Can you check?",Finance
+HIST-1226,Quote needed for order,Good morning. Procurement asks for a second quote for order PO-90112. What is the process?,Finance
+HIST-1235,Budget report access,"Hi, I have taken over budget responsibility for unit 7740 and need the monthly reports.",Finance
+HIST-1236,Wrong cost center on order,"Hi support, Order PO-88123 was booked to the wrong cost center. Should be 4410. Correct before month-end?",Finance
+HIST-1244,Light flickering in corridor,"Hi support, The light outside room E201 flickers badly. Two weeks now.",Facilities
+HIST-1245,Need access to the HR portal admin view,Good morning. I need access to the HR portal admin view before next week. My manager Anna Lindberg has approved.,IT
+HIST-1255,Invoice not paid,"Hello, A supplier says invoice EXP-5531 is overdue and mentions late fees.",Finance
+HIST-1264,Need access to the finance reporting system,Good morning. I need access to the data warehouse before on Friday. My manager Johan Vikström has approved.,IT
+HIST-1268,Invoice not paid,Good morning. A supplier says invoice PO-88123 is overdue and mentions late fees.,Finance
+HIST-1270,Missing salary supplement,"Good morning. My August salary is missing the on-call supplement, about 88 SEK.",Finance
+HIST-1275,New employee onboarding,Good morning. My new team member starts today. Which registrations must be done before then?,HR
+HIST-1276,Too warm in A123,Good morning. Room A123 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-1277,Too warm in D105,Room B217 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-1284,Overtime not paid out,"Hi support, The overtime from the August deadline week is not on my payslip.",Finance
+HIST-1288,Quote needed for order,"Hi support, Procurement asks for a second quote for order INV-20477. What is the process?",Finance
+HIST-1303,Need access to the finance reporting system,I need access to the data warehouse before tomorrow. My manager Li Wei has approved.,IT
+HIST-1305,Broken chair,"Hello, The chair at desk 88 has a broken armrest and tilts to one side.",Facilities
+HIST-1312,Travel expense claim,Good morning. I submitted travel expenses from the Tampere conference weeks ago. Reference PO-88123.,Finance
+HIST-1313,Too warm in D105,"Hi, Room A123 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+HIST-1316,Wrong cost center on order,"Hello, Order INV-20477 was booked to the wrong cost center. Should be 5520. Correct before month-end?",Finance
+HIST-1324,Software install request,"Hello, I need SPSS installed for a project starting next week.",IT
+HIST-1327,Projector broken in B217,"Hi, The projector in room A123 is not getting any signal. Seminar tomorrow at 10.",Facilities
+HIST-1332,Projector broken in A123,The projector in room E201 is not getting any signal. Seminar today at 10.,Facilities
+HIST-1334,Missing salary supplement,"My August salary is missing the on-call supplement, about 88 SEK.",Finance
+HIST-1343,Software install request,"Hello, I need Adobe Illustrator installed for a project starting next week.",IT
+HIST-1344,Pension scheme question,"Hi support, I received a letter about pension options and am unsure which applies to my contract.",HR
+HIST-1348,Broken chair,The chair at desk 4 has a broken armrest and tilts to one side.,Facilities
+HIST-1350,Projector broken in E201,The projector in room A123 is not getting any signal. Seminar on Thursday at 10.,Facilities
+HIST-1351,Wrong cost center on order,"Hi, Order EXP-5531 was booked to the wrong cost center. Should be 5520. Correct before month-end?",Finance
+HIST-1359,Missing salary supplement,"My March salary is missing the on-call supplement, about 88 SEK.",Finance
+HIST-1360,Wrong cost center on order,"Hi, Order EXP-5531 was booked to the wrong cost center. Should be 4410. Correct before month-end?",Finance
+HIST-1362,Travel expense claim,Good morning. I submitted travel expenses from the Oslo conference weeks ago. Reference INV-20477.,Finance
+HIST-1365,New employee onboarding,"Hello, My new team member starts on Thursday. Which registrations must be done before then?",HR
+HIST-1368,Quote needed for order,Good morning. Procurement asks for a second quote for order PO-88123. What is the process?,Finance
+HIST-1370,Laptop will not start,"Hi support, My laptop shows a black screen when I press the power button. I have a deadline next Monday.",IT
+HIST-1376,Request extra whiteboard,"Hi support, Could we get another whiteboard mounted in meeting room E201?",Facilities
+HIST-1383,Quote needed for order,"Hi support, Procurement asks for a second quote for order EXP-5531. What is the process?",Finance
+HIST-1386,Travel expense claim,"Hello, I submitted travel expenses from the Munich conference weeks ago. Reference INV-19984.",Finance
+HIST-1390,Quote needed for order,"Hello, Procurement asks for a second quote for order INV-19984. What is the process?",Finance
+HIST-1402,Need access to the finance reporting system,"Hello, I need access to the data warehouse before next Monday. My manager Anna Lindberg has approved.",IT
+HIST-1406,Too cold in office,"Hi support, It has been freezing in room F114 all week. Can someone check the heating?",Facilities
+HIST-1407,Certificate of employment,"Hello, I need a certificate of employment for my bank before on Thursday.",HR
+HIST-1415,Travel expense claim,I submitted travel expenses from the Copenhagen conference weeks ago. Reference INV-20477.,Finance
+HIST-1422,Invoice not paid,"Hi support, A supplier says invoice EXP-6102 is overdue and mentions late fees.",Finance
+HIST-1425,Too warm in D105,Room C310 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-1426,Too warm in D105,Room E201 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+HIST-1431,Overtime not paid out,Good morning. The overtime from the June deadline week is not on my payslip.,Finance
+HIST-1432,Need access to the finance reporting system,"Hi, I need access to the HR portal admin view before next Monday. My manager Sara Öberg has approved.",IT
+HIST-1433,Software install request,Good morning. I need LabVIEW installed for a project starting next week.,IT
+HIST-1435,Budget report access,"Hi support, I have taken over budget responsibility for unit 3310 and need the monthly reports.",Finance
+HIST-1439,Wrong cost center on order,Order PO-90112 was booked to the wrong cost center. Should be 4410. Correct before month-end?,Finance
+HIST-1446,Need access to the lab booking system,"Hi, I need access to the lab booking system before tomorrow. My manager Johan Vikström has approved.",IT
+HIST-1456,Broken chair,"Hi support, The chair at desk 88 has a broken armrest and tilts to one side.",Facilities
+HIST-1460,Missing salary supplement,"Good morning. My November salary is missing the on-call supplement, about 2300 SEK.",Finance
+HIST-1464,Wrong cost center on order,Order INV-20477 was booked to the wrong cost center. Should be 4410. Correct before month-end?,Finance
+HIST-1466,Wrong cost center on order,Good morning. Order EXP-5531 was booked to the wrong cost center. Should be 3310. Correct before month-end?,Finance
+HIST-1467,Travel expense claim,"Hi support, I submitted travel expenses from the Tampere conference weeks ago. Reference EXP-5531.",Finance
+HIST-1471,Certificate of employment,"Hi, I need a certificate of employment for my bank before next week.",HR
+HIST-1476,Travel expense claim,I submitted travel expenses from the Stockholm conference weeks ago. Reference PO-88123.,Finance
+HIST-1479,Request extra whiteboard,Could we get another whiteboard mounted in meeting room A123?,Facilities
+HIST-1487,Need access to the data warehouse,"Hi support, I need access to the HR portal admin view before tomorrow. My manager Johan Vikström has approved.",IT
+HIST-1488,Projector broken in A123,The projector in room A123 is not getting any signal. Seminar on Friday at 10.,Facilities
+HIST-1496,Request extra whiteboard,"Hi support, Could we get another whiteboard mounted in meeting room D105?",Facilities
+HIST-1499,Light flickering in corridor,The light outside room D105 flickers badly. Two weeks now.,Facilities
+HIST-1500,Door handle loose,"Hi support, The handle on the E201 door is about to fall off.",Facilities

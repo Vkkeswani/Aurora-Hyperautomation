@@ -1,0 +1,251 @@
+ticket_id,subject,body,team
+M2-001,Cannot log in after update,Good morning. Since the system update I can't get into my account. It says my credentials are invalid.,IT
+M2-002,Invoice not paid,A supplier says invoice PO-90112 is overdue and mentions late fees.,Finance
+M2-003,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT
+M2-004,Budget report access,I have taken over budget responsibility for unit 3310 and need the monthly reports.,Finance
+M2-005,Polaris sign-on loops forever,"Since the Polaris rollout, signing in just loops back to the start page. Cleared cookies, no change.",IT
+M2-006,Email not syncing on phone,Work email stopped syncing on my phone since yesterday. Calendar still works.,IT
+M2-007,Cannot log in after update,Since the system update I can't get into my account. It says my credentials are invalid.,IT
+M2-008,Forgot my password,I forgot my password after the holidays. Can you reset it?,IT
+M2-009,Email not syncing on phone,Work email stopped syncing on my phone since yesterday. Calendar still works.,IT
+M2-010,Too cold in office,It has been freezing in room A123 all week. Can someone check the heating?,Facilities
+M2-011,Laptop will not start,"Hello, My laptop shows a black screen when I press the power button. I have a deadline on Thursday.",IT
+M2-012,Missing salary supplement,"Hi support, My November salary is missing the on-call supplement, about 1450 SEK.",Finance
+M2-013,Budget report access,Good morning. I have taken over budget responsibility for unit 7740 and need the monthly reports.,Finance
+M2-014,Broken chair,"Hello, The chair at desk 512 has a broken armrest and tilts to one side.",Facilities
+M2-015,Light flickering in corridor,"Hi support, The light outside room B217 flickers badly. Two weeks now.",Facilities
+M2-016,Polaris logged me out of everything,After the migration to Polaris this week I am signed out everywhere and my old bookmarks all break.,IT
+M2-017,Overtime not paid out,"Hello, The overtime from the January deadline week is not on my payslip.",Finance
+M2-018,Cannot get past Polaris,Polaris asks me to verify with a code but no code ever arrives. I am stuck outside every system.,IT
+M2-019,Forgot my password,"Hi support, I forgot my password after the holidays. Can you reset it?",IT
+M2-020,Certificate of employment,"Hello, I need a certificate of employment for my bank before on Friday.",HR
+M2-021,Payment reminder received,We got a reminder about EXP-5531 although I believe it was paid. Can you check?,Finance
+M2-022,Polaris sign-on loops forever,"Since the Polaris rollout, signing in just loops back to the start page. Cleared cookies, no change.",IT
+M2-023,Overtime not paid out,"Hello, The overtime from the March deadline week is not on my payslip.",Finance
+M2-024,Parking permit question,How do I renew my parking permit for the autumn?,Facilities
+M2-025,Parental leave application,I want to apply for parental leave starting in March. Which forms and deadlines apply?,HR
+M2-026,Purchase card blocked,My purchase card was declined at checkout. No warning. Balance should be fine.,Finance
+M2-027,Light flickering in corridor,The light outside room F114 flickers badly. Two weeks now.,Facilities
+M2-028,Overtime not paid out,The overtime from the January deadline week is not on my payslip.,Finance
+M2-029,Budget report access,"Hi support, I have taken over budget responsibility for unit 5520 and need the monthly reports.",Finance
+M2-030,Need access to the HR portal admin view,"Hello, I need access to the lab booking system before next week. My manager Erik Sund has approved.",IT
+M2-031,Name change after marriage,"Hi support, I recently married and need my name updated in all systems.",HR
+M2-032,Certificate of employment,I need a certificate of employment for my bank before on Friday.,HR
+M2-033,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT
+M2-034,Budget report access,Good morning. I have taken over budget responsibility for unit 4410 and need the monthly reports.,Finance
+M2-035,Certificate of employment,I need a certificate of employment for my bank before today.,HR
+M2-036,Parental leave application,"Hi support, I want to apply for parental leave starting in August. Which forms and deadlines apply?",HR
+M2-037,New employee onboarding,Good morning. My new team member starts tomorrow. Which registrations must be done before then?,HR
+M2-038,System runs very slowly,Everything takes minutes to open since the last update. Restart did not help.,IT
+M2-039,Laptop will not start,"Hello, My laptop shows a black screen when I press the power button. I have a deadline on Friday.",IT
+M2-040,Overtime not paid out,The overtime from the January deadline week is not on my payslip.,Finance
+M2-041,System runs very slowly,"Hi, Everything takes minutes to open since the last update. Restart did not help.",IT
+M2-042,Software install request,"Hello, I need LabVIEW installed for a project starting next week.",IT
+M2-043,Approvals blocked by Polaris,I cannot approve anything since Polaris came; the approval page says my session is invalid.,IT
+M2-044,Forgot my password,"Hi support, I forgot my password after the holidays. Can you reset it?",IT
+M2-045,Cannot get past Polaris,Polaris asks me to verify with a code but no code ever arrives. I am stuck outside every system.,IT
+M2-046,Polaris logged me out of everything,After the migration to Polaris this week I am signed out everywhere and my old bookmarks all break.,IT
+M2-047,Door handle loose,The handle on the A123 door is about to fall off.,Facilities
+M2-048,Travel expense claim,I submitted travel expenses from the Copenhagen conference weeks ago. Reference INV-20477.,Finance
+M2-049,Travel expense claim,I submitted travel expenses from the Stockholm conference weeks ago. Reference EXP-5531.,Finance
+M2-050,Name change after marriage,I recently married and need my name updated in all systems.,HR
+M2-051,Polaris logged me out of everything,After the migration to Polaris this week I am signed out everywhere and my old bookmarks all break.,IT
+M2-052,Invoice not paid,Good morning. A supplier says invoice EXP-6102 is overdue and mentions late fees.,Finance
+M2-053,Polaris sign-on loops forever,"Since the Polaris rollout, signing in just loops back to the start page. Cleared cookies, no change.",IT
+M2-054,Parental leave application,"Hello, I want to apply for parental leave starting in July. Which forms and deadlines apply?",HR
+M2-055,New sign-on rejects my browser,Polaris says my browser is unsupported. It is the standard one we all use.,IT
+M2-056,Invoice not paid,"Hello, A supplier says invoice PO-88123 is overdue and mentions late fees.",Finance
+M2-057,Name change after marriage,"Hi support, I recently married and need my name updated in all systems.",HR
+M2-058,Polaris sign-on loops forever,"Since the Polaris rollout, signing in just loops back to the start page. Cleared cookies, no change.",IT
+M2-059,Quote needed for order,"Hello, Procurement asks for a second quote for order EXP-6102. What is the process?",Finance
+M2-060,Request extra whiteboard,"Hi, Could we get another whiteboard mounted in meeting room B217?",Facilities
+M2-061,Certificate of employment,Good morning. I need a certificate of employment for my bank before next week.,HR
+M2-062,Quote needed for order,Good morning. Procurement asks for a second quote for order PO-88123. What is the process?,Finance
+M2-063,Polaris logged me out of everything,After the migration to Polaris this week I am signed out everywhere and my old bookmarks all break.,IT
+M2-064,Quote needed for order,Procurement asks for a second quote for order EXP-6102. What is the process?,Finance
+M2-065,Screen flickering,"Hi, External monitor flickers constantly. Different cable did not help.",IT
+M2-066,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT
+M2-067,Water leak in kitchen,"Hello, Water pooling under the sink in the floor 2 kitchen. Getting worse.",Facilities
+M2-068,Budget report access,"Hi, I have taken over budget responsibility for unit 4410 and need the monthly reports.",Finance
+M2-069,Budget report access,I have taken over budget responsibility for unit 7740 and need the monthly reports.,Finance
+M2-070,Shared drive missing,"Hi, The department shared drive no longer appears in my file explorer.",IT
+M2-071,Budget report access,I have taken over budget responsibility for unit 5520 and need the monthly reports.,Finance
+M2-072,Overtime not paid out,"Hi, The overtime from the June deadline week is not on my payslip.",Finance
+M2-073,Invoice not paid,A supplier says invoice PO-88123 is overdue and mentions late fees.,Finance
+M2-074,Stuck in Polaris onboarding,The Polaris onboarding wizard freezes at step 3 of 5 every time. Tried two machines.,IT
+M2-075,Forgot my password,I forgot my password after the holidays. Can you reset it?,IT
+M2-076,Request extra whiteboard,Could we get another whiteboard mounted in meeting room D105?,Facilities
+M2-077,Purchase card blocked,My purchase card was declined at checkout. No warning. Balance should be fine.,Finance
+M2-078,Name change after marriage,I recently married and need my name updated in all systems.,HR
+M2-079,VPN keeps disconnecting,"Hi support, Working from home and the VPN drops every 20 minutes. Restarting helps briefly.",IT
+M2-080,Question about vacation days,"Hello, How many vacation days do I have left? The portal shows two different numbers.",HR
+M2-081,Need access to the finance reporting system,"Hello, I need access to the data warehouse before next Monday. My manager Anna Lindberg has approved.",IT
+M2-082,Approvals blocked by Polaris,I cannot approve anything since Polaris came; the approval page says my session is invalid.,IT
+M2-083,Email not syncing on phone,"Hello, Work email stopped syncing on my phone since yesterday. Calendar still works.",IT
+M2-084,Cannot open attachments,Attachments in the webmail refuse to open. Error says format not supported.,IT
+M2-085,System runs very slowly,"Hi support, Everything takes minutes to open since the last update. Restart did not help.",IT
+M2-086,Missing salary supplement,"Hello, My June salary is missing the on-call supplement, about 88 SEK.",Finance
+M2-087,VPN keeps disconnecting,Good morning. Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT
+M2-088,Polaris logged me out of everything,After the migration to Polaris this week I am signed out everywhere and my old bookmarks all break.,IT
+M2-089,Polaris asks for department code,During Polaris setup it wants a department code nobody seems to know. Who has these?,IT
+M2-090,Parking permit question,How do I renew my parking permit for the autumn?,Facilities
+M2-091,How to claim expenses,First time claiming expenses. Is there a guide? Receipts from a project trip.,Finance
+M2-092,Projector broken in E201,Good morning. The projector in room B217 is not getting any signal. Seminar tomorrow at 10.,Facilities
+M2-093,Screen flickering,"Hi, External monitor flickers constantly. Different cable did not help.",IT
+M2-094,Purchase card blocked,Good morning. My purchase card was declined at checkout. No warning. Balance should be fine.,Finance
+M2-095,Elevator out of order,The east elevator has been standing still since yesterday morning.,Facilities
+M2-096,Name change after marriage,"Hi, I recently married and need my name updated in all systems.",HR
+M2-097,Certificate of employment,Good morning. I need a certificate of employment for my bank before next week.,HR
+M2-098,Budget report access,"Hi, I have taken over budget responsibility for unit 5520 and need the monthly reports.",Finance
+M2-099,Travel expense claim,"Hello, I submitted travel expenses from the Oslo conference weeks ago. Reference PO-90112.",Finance
+M2-100,Request extra whiteboard,"Hello, Could we get another whiteboard mounted in meeting room E201?",Facilities
+M2-101,Software install request,"Hi support, I need Adobe Illustrator installed for a project starting next week.",IT
+M2-102,Forgot my password,I forgot my password after the holidays. Can you reset it?,IT
+M2-103,Light flickering in corridor,The light outside room E201 flickers badly. Two weeks now.,Facilities
+M2-104,Cannot log in after update,"Hi support, Since the system update I can't get into my account. It says my credentials are invalid.",IT
+M2-105,Password reset link expired,The reset link you sent expired before I could use it. Can you send a new one?,IT
+M2-106,Request extra whiteboard,Could we get another whiteboard mounted in meeting room B217?,Facilities
+M2-107,Access card not working,My access card stopped opening the lab door on floor 3. Main entrance works.,Facilities
+M2-108,Elevator out of order,Good morning. The east elevator has been standing still since yesterday morning.,Facilities
+M2-109,VPN keeps disconnecting,"Hi, Working from home and the VPN drops every 20 minutes. Restarting helps briefly.",IT
+M2-110,New sign-on rejects my browser,Polaris says my browser is unsupported. It is the standard one we all use.,IT
+M2-111,Cannot log in after update,"Hi support, Since the system update I can't get into my account. It says my credentials are invalid.",IT
+M2-112,Budget report access,I have taken over budget responsibility for unit 4410 and need the monthly reports.,Finance
+M2-113,Cannot log in after update,Since the system update I can't get into my account. It says my credentials are invalid.,IT
+M2-114,Payment reminder received,"Hello, We got a reminder about INV-20477 although I believe it was paid. Can you check?",Finance
+M2-115,Too cold in office,"Hi support, It has been freezing in room A123 all week. Can someone check the heating?",Facilities
+M2-116,Email not syncing on phone,"Hi, Work email stopped syncing on my phone since yesterday. Calendar still works.",IT
+M2-117,Polaris asks for department code,During Polaris setup it wants a department code nobody seems to know. Who has these?,IT
+M2-118,System runs very slowly,Everything takes minutes to open since the last update. Restart did not help.,IT
+M2-119,Overtime not paid out,The overtime from the June deadline week is not on my payslip.,Finance
+M2-120,Too warm in E201,Room A123 is unbearably warm since Monday. The radiator seems stuck on full.,Facilities
+M2-121,Laptop will not start,Good morning. My laptop shows a black screen when I press the power button. I have a deadline today.,IT
+M2-122,Elevator out of order,Good morning. The east elevator has been standing still since yesterday morning.,Facilities
+M2-123,Cleaning request,"Hello, Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.",Facilities
+M2-124,Travel expense claim,I submitted travel expenses from the Oslo conference weeks ago. Reference PO-90112.,Finance
+M2-125,Printer not found,My computer cannot find the floor printer since the network change.,IT
+M2-126,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT
+M2-127,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline on Friday.,IT
+M2-128,Polaris and the lab systems,The lab booking system does not accept my Polaris identity. Worked fine before the rollout.,IT
+M2-129,System runs very slowly,Everything takes minutes to open since the last update. Restart did not help.,IT
+M2-130,Screen flickering,"Hi, External monitor flickers constantly. Different cable did not help.",IT
+M2-131,Budget report access,"Hello, I have taken over budget responsibility for unit 5520 and need the monthly reports.",Finance
+M2-132,Travel expense claim,"Hi, I submitted travel expenses from the Kiruna conference weeks ago. Reference PO-90112.",Finance
+M2-133,Email not syncing on phone,Work email stopped syncing on my phone since yesterday. Calendar still works.,IT
+M2-134,Screen flickering,"Hi, External monitor flickers constantly. Different cable did not help.",IT
+M2-135,System runs very slowly,"Hello, Everything takes minutes to open since the last update. Restart did not help.",IT
+M2-136,Shared drive missing,The department shared drive no longer appears in my file explorer.,IT
+M2-137,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT
+M2-138,Missing salary supplement,"My August salary is missing the on-call supplement, about 88 SEK.",Finance
+M2-139,Email not syncing on phone,Work email stopped syncing on my phone since yesterday. Calendar still works.,IT
+M2-140,Two-factor app broken,New phone and the authenticator no longer generates valid codes.,IT
+M2-141,Question about vacation days,"Hi, How many vacation days do I have left? The portal shows two different numbers.",HR
+M2-142,Password reset link expired,Good morning. The reset link you sent expired before I could use it. Can you send a new one?,IT
+M2-143,Approvals blocked by Polaris,I cannot approve anything since Polaris came; the approval page says my session is invalid.,IT
+M2-144,Printer not found,"Hi support, My computer cannot find the floor printer since the network change.",IT
+M2-145,Cleaning request,"Hi, Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.",Facilities
+M2-146,Password reset link expired,"Hi, The reset link you sent expired before I could use it. Can you send a new one?",IT
+M2-147,System runs very slowly,Everything takes minutes to open since the last update. Restart did not help.,IT
+M2-148,Pension scheme question,"Hello, I received a letter about pension options and am unsure which applies to my contract.",HR
+M2-149,Cannot get past Polaris,Polaris asks me to verify with a code but no code ever arrives. I am stuck outside every system.,IT
+M2-150,Polaris logged me out of everything,After the migration to Polaris this week I am signed out everywhere and my old bookmarks all break.,IT
+M2-151,Travel expense claim,I submitted travel expenses from the Oslo conference weeks ago. Reference INV-19984.,Finance
+M2-152,Approvals blocked by Polaris,I cannot approve anything since Polaris came; the approval page says my session is invalid.,IT
+M2-153,Need access to the finance reporting system,Good morning. I need access to the data warehouse before on Friday. My manager Johan Vikström has approved.,IT
+M2-154,Cleaning request,Something was spilled in the stairwell between floors 2 and 3 and needs cleaning.,Facilities
+M2-155,Password reset link expired,"Hello, The reset link you sent expired before I could use it. Can you send a new one?",IT
+M2-156,Email not syncing on phone,Work email stopped syncing on my phone since yesterday. Calendar still works.,IT
+M2-157,Pension scheme question,"Hello, I received a letter about pension options and am unsure which applies to my contract.",HR
+M2-158,Payment reminder received,Good morning. We got a reminder about INV-19984 although I believe it was paid. Can you check?,Finance
+M2-159,Door handle loose,"Hi support, The handle on the B217 door is about to fall off.",Facilities
+M2-160,Question about vacation days,"Hello, How many vacation days do I have left? The portal shows two different numbers.",HR
+M2-161,System runs very slowly,"Hi, Everything takes minutes to open since the last update. Restart did not help.",IT
+M2-162,VPN keeps disconnecting,Good morning. Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT
+M2-163,Broken chair,"Hi support, The chair at desk 4 has a broken armrest and tilts to one side.",Facilities
+M2-164,New sign-on rejects my browser,Polaris says my browser is unsupported. It is the standard one we all use.,IT
+M2-165,Laptop will not start,Good morning. My laptop shows a black screen when I press the power button. I have a deadline on Friday.,IT
+M2-166,Cannot log in after update,Since the system update I can't get into my account. It says my credentials are invalid.,IT
+M2-167,Polaris sign-on loops forever,"Since the Polaris rollout, signing in just loops back to the start page. Cleared cookies, no change.",IT
+M2-168,Need access to the data warehouse,I need access to the lab booking system before next week. My manager Erik Sund has approved.,IT
+M2-169,Polaris sign-on loops forever,"Since the Polaris rollout, signing in just loops back to the start page. Cleared cookies, no change.",IT
+M2-170,Parking permit question,How do I renew my parking permit for the autumn?,Facilities
+M2-171,Polaris and the lab systems,The lab booking system does not accept my Polaris identity. Worked fine before the rollout.,IT
+M2-172,Cannot open attachments,Attachments in the webmail refuse to open. Error says format not supported.,IT
+M2-173,Invoice not paid,A supplier says invoice PO-90112 is overdue and mentions late fees.,Finance
+M2-174,Two-factor app broken,Good morning. New phone and the authenticator no longer generates valid codes.,IT
+M2-175,Screen flickering,"Hello, External monitor flickers constantly. Different cable did not help.",IT
+M2-176,Invoice not paid,A supplier says invoice EXP-5531 is overdue and mentions late fees.,Finance
+M2-177,Budget report access,Good morning. I have taken over budget responsibility for unit 5520 and need the monthly reports.,Finance
+M2-178,Travel expense claim,I submitted travel expenses from the Copenhagen conference weeks ago. Reference PO-90112.,Finance
+M2-179,Screen flickering,"Hi support, External monitor flickers constantly. Different cable did not help.",IT
+M2-180,Invoice not paid,"Hi, A supplier says invoice INV-19984 is overdue and mentions late fees.",Finance
+M2-181,Purchase card blocked,"Hello, My purchase card was declined at checkout. No warning. Balance should be fine.",Finance
+M2-182,Polaris asks for department code,During Polaris setup it wants a department code nobody seems to know. Who has these?,IT
+M2-183,Forgot my password,"Hi, I forgot my password after the holidays. Can you reset it?",IT
+M2-184,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes. Restarting helps briefly.,IT
+M2-185,Wrong cost center on order,Order INV-19984 was booked to the wrong cost center. Should be 5520. Correct before month-end?,Finance
+M2-186,Stuck in Polaris onboarding,The Polaris onboarding wizard freezes at step 3 of 5 every time. Tried two machines.,IT
+M2-187,Pension scheme question,I received a letter about pension options and am unsure which applies to my contract.,HR
+M2-188,Travel expense claim,I submitted travel expenses from the Munich conference weeks ago. Reference PO-90112.,Finance
+M2-189,Access card not working,My access card stopped opening the lab door on floor 3. Main entrance works.,Facilities
+M2-190,Two-factor app broken,New phone and the authenticator no longer generates valid codes.,IT
+M2-191,New sign-on rejects my browser,Polaris says my browser is unsupported. It is the standard one we all use.,IT
+M2-192,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT
+M2-193,Too cold in office,"Hi support, It has been freezing in room E201 all week. Can someone check the heating?",Facilities
+M2-194,Polaris logged me out of everything,After the migration to Polaris this week I am signed out everywhere and my old bookmarks all break.,IT
+M2-195,New employee onboarding,"Hi, My new team member starts on Thursday. Which registrations must be done before then?",HR
+M2-196,Invoice not paid,A supplier says invoice INV-20477 is overdue and mentions late fees.,Finance
+M2-197,Broken chair,"Hi, The chair at desk 512 has a broken armrest and tilts to one side.",Facilities
+M2-198,Payment reminder received,Good morning. We got a reminder about INV-19984 although I believe it was paid. Can you check?,Finance
+M2-199,Light flickering in corridor,The light outside room A123 flickers badly. Two weeks now.,Facilities
+M2-200,Purchase card blocked,My purchase card was declined at checkout. No warning. Balance should be fine.,Finance
+M2-201,Printer not found,Good morning. My computer cannot find the floor printer since the network change.,IT
+M2-202,Payment reminder received,We got a reminder about EXP-5531 although I believe it was paid. Can you check?,Finance
+M2-203,Certificate of employment,"Hello, I need a certificate of employment for my bank before today.",HR
+M2-204,Shared drive missing,The department shared drive no longer appears in my file explorer.,IT
+M2-205,Cannot get past Polaris,Polaris asks me to verify with a code but no code ever arrives. I am stuck outside every system.,IT
+M2-206,Travel expense claim,I submitted travel expenses from the Oslo conference weeks ago. Reference PO-88123.,Finance
+M2-207,Polaris sign-on loops forever,"Since the Polaris rollout, signing in just loops back to the start page. Cleared cookies, no change.",IT
+M2-208,Stuck in Polaris onboarding,The Polaris onboarding wizard freezes at step 3 of 5 every time. Tried two machines.,IT
+M2-209,Sick leave reporting,I was sick Monday and Tuesday but the system will not accept retroactive reporting.,HR
+M2-210,Parking permit question,How do I renew my parking permit for the autumn?,Facilities
+M2-211,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline on Thursday.,IT
+M2-212,Update emergency contact,"Hello, I need to update my emergency contact after moving.",HR
+M2-213,Quote needed for order,Procurement asks for a second quote for order PO-88123. What is the process?,Finance
+M2-214,Screen flickering,External monitor flickers constantly. Different cable did not help.,IT
+M2-215,Missing salary supplement,"My November salary is missing the on-call supplement, about 88 SEK.",Finance
+M2-216,Shared drive missing,The department shared drive no longer appears in my file explorer.,IT
+M2-217,Cannot open attachments,"Hi, Attachments in the webmail refuse to open. Error says format not supported.",IT
+M2-218,Software install request,I need Visual Studio installed for a project starting next week.,IT
+M2-219,Polaris and the lab systems,The lab booking system does not accept my Polaris identity. Worked fine before the rollout.,IT
+M2-220,Stuck in Polaris onboarding,The Polaris onboarding wizard freezes at step 3 of 5 every time. Tried two machines.,IT
+M2-221,Need access to the finance reporting system,"Hi, I need access to the HR portal admin view before next Monday. My manager Sara Öberg has approved.",IT
+M2-222,Printer not found,"Hello, My computer cannot find the floor printer since the network change.",IT
+M2-223,VPN keeps disconnecting,"Hi support, Working from home and the VPN drops every 20 minutes. Restarting helps briefly.",IT
+M2-224,Door handle loose,The handle on the C310 door is about to fall off.,Facilities
+M2-225,Cannot open attachments,"Hi, Attachments in the webmail refuse to open. Error says format not supported.",IT
+M2-226,Password reset link expired,Good morning. The reset link you sent expired before I could use it. Can you send a new one?,IT
+M2-227,Polaris sign-on loops forever,"Since the Polaris rollout, signing in just loops back to the start page. Cleared cookies, no change.",IT
+M2-228,Two-factor app broken,Good morning. New phone and the authenticator no longer generates valid codes.,IT
+M2-229,Question about vacation days,"Hi, How many vacation days do I have left? The portal shows two different numbers.",HR
+M2-230,Update emergency contact,I need to update my emergency contact after moving.,HR
+M2-231,Light flickering in corridor,"Hi support, The light outside room F114 flickers badly. Two weeks now.",Facilities
+M2-232,Too warm in B217,"Hi, Room A123 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+M2-233,Overtime not paid out,"Hi, The overtime from the January deadline week is not on my payslip.",Finance
+M2-234,Too warm in B217,"Hi support, Room D105 is unbearably warm since Monday. The radiator seems stuck on full.",Facilities
+M2-235,Shared drive missing,The department shared drive no longer appears in my file explorer.,IT
+M2-236,Cannot get past Polaris,Polaris asks me to verify with a code but no code ever arrives. I am stuck outside every system.,IT
+M2-237,Access card not working,Good morning. My access card stopped opening the lab door on floor 3. Main entrance works.,Facilities
+M2-238,Water leak in kitchen,"Hi support, Water pooling under the sink in the floor 2 kitchen. Getting worse.",Facilities
+M2-239,Too cold in office,It has been freezing in room C310 all week. Can someone check the heating?,Facilities
+M2-240,Printer not found,My computer cannot find the floor printer since the network change.,IT
+M2-241,Elevator out of order,"Hello, The east elevator has been standing still since yesterday morning.",Facilities
+M2-242,Cannot get past Polaris,Polaris asks me to verify with a code but no code ever arrives. I am stuck outside every system.,IT
+M2-243,Pension scheme question,"Hi, I received a letter about pension options and am unsure which applies to my contract.",HR
+M2-244,How to claim expenses,Good morning. First time claiming expenses. Is there a guide? Receipts from a project trip.,Finance
+M2-245,Password reset link expired,"Hello, The reset link you sent expired before I could use it. Can you send a new one?",IT
+M2-246,Printer not found,My computer cannot find the floor printer since the network change.,IT
+M2-247,Password reset link expired,"Hello, The reset link you sent expired before I could use it. Can you send a new one?",IT
+M2-248,Polaris and the lab systems,The lab booking system does not accept my Polaris identity. Worked fine before the rollout.,IT
+M2-249,Confidential conversation request,Good morning. I would like to speak confidentially with someone about a conflict in my team.,HR
+M2-250,Payment reminder received,"Hi, We got a reminder about PO-90112 although I believe it was paid. Can you check?",Finance

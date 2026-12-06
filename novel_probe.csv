@@ -1,0 +1,7 @@
+ticket_id,subject,body,team
+NOVEL-1,Polaris rollout broke my sign-on,After the Polaris rollout this morning my single sign-on refuses everything and every service asks me to authenticate again.,IT
+NOVEL-2,Wasp nest outside our window,There is a wasp nest right outside our window on floor 4 and they are starting to get inside.,Facilities
+NOVEL-3,Need to talk after what happened at the afterwork,Something happened at the afterwork last Friday that I need to discuss with somebody in confidence.,HR
+NOVEL-4,Per diem for Brussels converted at a strange rate,My per diem for the Brussels trip was converted with an odd exchange rate. Who handles currency corrections?,Finance
+NOVEL-5,Wiki is read-only for me,Since the migration our wiki shows me everything read-only although I am listed as an editor.,IT
+NOVEL-6,Bike shelter lock jammed,The lock on the bike shelter behind building D is jammed again and half the bikes are stuck inside.,Facilities

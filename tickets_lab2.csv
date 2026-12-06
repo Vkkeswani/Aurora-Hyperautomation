@@ -1,0 +1,140 @@
+ticket_id,subject,body,team
+LAB2-001,Shared drive missing,The department shared drive no longer appears in my file explorer. Colleagues can see it fine.,IT
+LAB2-002,Missing salary supplement,"My July salary is missing the on-call supplement, roughly 1450 SEK. Payslip attached.",Finance
+LAB2-003,Travel expense claim,I submitted my travel expenses from the Copenhagen conference three weeks ago and have heard nothing. Reference INV-19984.,Finance
+LAB2-004,Wrong cost center on order,Order PO-90112 was booked to the wrong cost center. It should be 4410. Can this be corrected before month-end?,Finance
+LAB2-005,Screen flickering,"External monitor flickers constantly since we moved offices. Tried a different cable, no change.",IT
+LAB2-006,Purchase card blocked,My purchase card was declined at checkout today. No warning email. Balance should be fine.,Finance
+LAB2-007,Invoice not paid,A supplier called saying invoice EXP-5531 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-008,Conflict with colleague,I would like to speak confidentially with someone about an ongoing conflict situation in my team.,HR
+LAB2-009,Projector broken in B217,The projector in room B217 is not getting any signal again. We have a seminar next Monday at 10.,Facilities
+LAB2-010,Purchase card blocked,My purchase card was declined at checkout today. No warning email. Balance should be fine.,Finance
+LAB2-011,Parental leave application,I would like to apply for parental leave starting in November. What forms do I need and what are the deadlines?,HR
+LAB2-012,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline on Friday. Please help.,IT
+LAB2-013,Missing salary supplement,"My June salary is missing the on-call supplement, roughly 1450 SEK. Payslip attached.",Finance
+LAB2-014,Travel expense claim,I submitted my travel expenses from the Oslo conference three weeks ago and have heard nothing. Reference PO-88123.,Finance
+LAB2-015,Conflict with colleague,I would like to speak confidentially with someone about an ongoing conflict situation in my team.,HR
+LAB2-016,Access card not working,My access card stopped opening the lab door on floor 3. It works on the main entrance.,Facilities
+LAB2-017,Purchase card blocked,My purchase card was declined at checkout today. No warning email. Balance should be fine.,Finance
+LAB2-018,Shared drive missing,The department shared drive no longer appears in my file explorer. Colleagues can see it fine.,IT
+LAB2-019,Invoice not paid,A supplier called saying invoice PO-88123 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-020,Paper for the bank,My bank wants a document confirming that I work here and what I earn monthly. Who can issue that?,HR
+LAB2-021,Invoice not paid,A supplier called saying invoice EXP-5531 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-022,Travel expense claim,I submitted my travel expenses from the Munich conference three weeks ago and have heard nothing. Reference INV-20477.,Finance
+LAB2-023,Too cold in office,It has been freezing in room D105 all week. Can someone look at the heating?,Facilities
+LAB2-024,Missing salary supplement,"My July salary is missing the on-call supplement, roughly 417 SEK. Payslip attached.",Finance
+LAB2-025,The code app on my new phone,Got a new phone and the app that generates the six-digit codes will not give me valid ones anymore.,IT
+LAB2-026,Shared drive missing,The department shared drive no longer appears in my file explorer. Colleagues can see it fine.,IT
+LAB2-027,,help,Unclear
+LAB2-028,Screen flickering,"External monitor flickers constantly since we moved offices. Tried a different cable, no change.",IT
+LAB2-029,Invoice not paid,A supplier called saying invoice PO-88123 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-030,Purchase card blocked,My purchase card was declined at checkout today. No warning email. Balance should be fine.,Finance
+LAB2-031,Missing salary supplement,"My July salary is missing the on-call supplement, roughly 23 SEK. Payslip attached.",Finance
+LAB2-032,Wrong cost center on order,Order INV-20477 was booked to the wrong cost center. It should be 4410. Can this be corrected before month-end?,Finance
+LAB2-033,Screen flickering,"External monitor flickers constantly since we moved offices. Tried a different cable, no change.",IT
+LAB2-034,Shared drive missing,The department shared drive no longer appears in my file explorer. Colleagues can see it fine.,IT
+LAB2-035,Conflict with colleague,I would like to speak confidentially with someone about an ongoing conflict situation in my team.,HR
+LAB2-036,Travel expense claim,I submitted my travel expenses from the Copenhagen conference three weeks ago and have heard nothing. Reference PO-90112.,Finance
+LAB2-037,Invoice not paid,A supplier called saying invoice PO-90112 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-038,How many days off do I have left,The portal shows two different numbers for my remaining days off this year. Which one is right?,HR
+LAB2-039,Missing salary supplement,"My August salary is missing the on-call supplement, roughly 417 SEK. Payslip attached.",Finance
+LAB2-040,Wrong cost center on order,Order EXP-5531 was booked to the wrong cost center. It should be 5520. Can this be corrected before month-end?,Finance
+LAB2-041,Time off when the baby arrives,"We are expecting in November and I need to sort out how to be home with the child. What forms, and when?",HR
+LAB2-042,Two-factor app broken,Got a new phone and the authenticator app no longer generates valid codes. I am locked out of everything.,IT
+LAB2-043,Shared drive missing,The department shared drive no longer appears in my file explorer. Colleagues can see it fine.,IT
+LAB2-044,Wrong cost center on order,Order INV-19984 was booked to the wrong cost center. It should be 3310. Can this be corrected before month-end?,Finance
+LAB2-045,Purchase card blocked,My purchase card was declined at checkout today. No warning email. Balance should be fine.,Finance
+LAB2-046,Fwd: Fwd: RE:,see below,Unclear
+LAB2-047,Purchase card blocked,My purchase card was declined at checkout today. No warning email. Balance should be fine.,Finance
+LAB2-048,Cannot log in after update,Since the system update yesterday I can't get into my account. It says my credentials are invalid but I am sure the password is right.,IT
+LAB2-049,Wrong unit charged for order PO-88123,Order PO-88123 was charged to unit 4410 but it should be 7740. Can it be corrected before closing?,Finance
+LAB2-050,Two-factor app broken,Got a new phone and the authenticator app no longer generates valid codes. I am locked out of everything.,IT
+LAB2-051,New software install request,I need SPSS installed on my work machine for a project starting next week. License is covered by the department.,IT
+LAB2-052,Card refused at checkout,My work card was refused at the store today with no warning. The balance should be fine.,Finance
+LAB2-053,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline next Monday. Please help.,IT
+LAB2-054,Two-factor app broken,Got a new phone and the authenticator app no longer generates valid codes. I am locked out of everything.,IT
+LAB2-055,Missing salary supplement,"My July salary is missing the on-call supplement, roughly 88 SEK. Payslip attached.",Finance
+LAB2-056,Wrong cost center on order,Order PO-90112 was booked to the wrong cost center. It should be 5520. Can this be corrected before month-end?,Finance
+LAB2-057,Wrong cost center on order,Order INV-20477 was booked to the wrong cost center. It should be 3310. Can this be corrected before month-end?,Finance
+LAB2-058,Projector broken in B217,The projector in room B217 is not getting any signal again. We have a seminar next Monday at 10.,Facilities
+LAB2-059,Conflict with colleague,I would like to speak confidentially with someone about an ongoing conflict situation in my team.,HR
+LAB2-060,Cannot log in after update,Since the system update yesterday I can't get into my account. It says my credentials are invalid but I am sure the password is right.,IT
+LAB2-061,Invoice not paid,A supplier called saying invoice EXP-5531 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-062,Access card not working,My access card stopped opening the lab door on floor 3. It works on the main entrance.,Facilities
+LAB2-063,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline next Monday. Please help.,IT
+LAB2-064,Invoice not paid,A supplier called saying invoice INV-20477 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-065,Screen flickering,"External monitor flickers constantly since we moved offices. Tried a different cable, no change.",IT
+LAB2-066,Travel expense claim,I submitted my travel expenses from the Munich conference three weeks ago and have heard nothing. Reference PO-88123.,Finance
+LAB2-067,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline today. Please help.,IT
+LAB2-068,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline on Friday. Please help.,IT
+LAB2-069,Water under the sink again,There is more and more water pooling under the sink in the floor 2 kitchen.,Facilities
+LAB2-070,Two-factor app broken,Got a new phone and the authenticator app no longer generates valid codes. I am locked out of everything.,IT
+LAB2-071,Conflict with colleague,I would like to speak confidentially with someone about an ongoing conflict situation in my team.,HR
+LAB2-072,Company we buy from is chasing us,A company we order materials from called about a payment that is apparently overdue. They mention late fees.,Finance
+LAB2-073,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline on Thursday. Please help.,IT
+LAB2-074,New software install request,I need AutoCAD installed on my work machine for a project starting next week. License is covered by the department.,IT
+LAB2-075,Projector broken in B217,The projector in room B217 is not getting any signal again. We have a seminar on Thursday at 10.,Facilities
+LAB2-076,Cannot log in after update,Since the system update yesterday I can't get into my account. It says my credentials are invalid but I am sure the password is right.,IT
+LAB2-077,Travel expense claim,I submitted my travel expenses from the Oslo conference three weeks ago and have heard nothing. Reference PO-90112.,Finance
+LAB2-078,Cannot log in after update,Since the system update yesterday I can't get into my account. It says my credentials are invalid but I am sure the password is right.,IT
+LAB2-079,New software install request,I need AutoCAD installed on my work machine for a project starting next week. License is covered by the department.,IT
+LAB2-080,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline tomorrow. Please help.,IT
+LAB2-081,Could not register my absence,I was home ill on Monday and Tuesday but the system refuses to let me report it afterwards.,HR
+LAB2-082,Pension scheme question,I received a letter about the pension scheme options and I am not sure which applies to my contract type.,HR
+LAB2-083,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline on Thursday. Please help.,IT
+LAB2-084,Travel expense claim,I submitted my travel expenses from the Copenhagen conference three weeks ago and have heard nothing. Reference INV-19984.,Finance
+LAB2-085,Missing salary supplement,"My July salary is missing the on-call supplement, roughly 417 SEK. Payslip attached.",Finance
+LAB2-086,Too cold in office,It has been freezing in room D105 all week. Can someone look at the heating?,Facilities
+LAB2-087,Shared drive missing,The department shared drive no longer appears in my file explorer. Colleagues can see it fine.,IT
+LAB2-088,Missing salary supplement,"My August salary is missing the on-call supplement, roughly 23 SEK. Payslip attached.",Finance
+LAB2-089,Wrong cost center on order,Order INV-20477 was booked to the wrong cost center. It should be 3310. Can this be corrected before month-end?,Finance
+LAB2-090,Missing salary supplement,"My June salary is missing the on-call supplement, roughly 1450 SEK. Payslip attached.",Finance
+LAB2-091,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes or so. Restarting helps briefly. Is there a known issue?,IT
+LAB2-092,Purchase card blocked,My purchase card was declined at checkout today. No warning email. Balance should be fine.,Finance
+LAB2-093,Missing salary supplement,"My June salary is missing the on-call supplement, roughly 2300 SEK. Payslip attached.",Finance
+LAB2-094,Freezing in C310,"It has been impossible to work in C310 all week, we are all wearing jackets indoors. Can someone look at it?",Facilities
+LAB2-095,(no subject),,Unclear
+LAB2-096,Still waiting for my money from the Oslo trip,I paid for the conference myself three weeks ago and have not gotten anything back yet. Reference EXP-5531.,Finance
+LAB2-097,Two-factor app broken,Got a new phone and the authenticator app no longer generates valid codes. I am locked out of everything.,IT
+LAB2-098,Access card not working,My access card stopped opening the lab door on floor 3. It works on the main entrance.,Facilities
+LAB2-099,Screen flickering,"External monitor flickers constantly since we moved offices. Tried a different cable, no change.",IT
+LAB2-100,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline today. Please help.,IT
+LAB2-101,Badge stopped working on floor 3,My badge opens the main entrance but not the lab door on floor 3 anymore.,Facilities
+LAB2-102,Missing salary supplement,"My August salary is missing the on-call supplement, roughly 417 SEK. Payslip attached.",Finance
+LAB2-103,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes or so. Restarting helps briefly. Is there a known issue?,IT
+LAB2-104,Locked out since the update,Nothing accepts my credentials since yesterday. I am completely locked out and I have a deadline tomorrow.,IT
+LAB2-105,Screen flickering,"External monitor flickers constantly since we moved offices. Tried a different cable, no change.",IT
+LAB2-106,Two-factor app broken,Got a new phone and the authenticator app no longer generates valid codes. I am locked out of everything.,IT
+LAB2-107,Purchase card blocked,My purchase card was declined at checkout today. No warning email. Balance should be fine.,Finance
+LAB2-108,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes or so. Restarting helps briefly. Is there a known issue?,IT
+LAB2-109,Conflict with colleague,I would like to speak confidentially with someone about an ongoing conflict situation in my team.,HR
+LAB2-110,Shared drive missing,The department shared drive no longer appears in my file explorer. Colleagues can see it fine.,IT
+LAB2-111,Invoice not paid,A supplier called saying invoice PO-88123 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-112,Invoice not paid,A supplier called saying invoice INV-19984 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-113,Too cold in office,It has been freezing in room C310 all week. Can someone look at the heating?,Facilities
+LAB2-114,Shared drive missing,The department shared drive no longer appears in my file explorer. Colleagues can see it fine.,IT
+LAB2-115,Light flickering in corridor,The fluorescent light outside room B217 flickers badly. It has been like this for two weeks.,Facilities
+LAB2-116,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes or so. Restarting helps briefly. Is there a known issue?,IT
+LAB2-117,Shared drive missing,The department shared drive no longer appears in my file explorer. Colleagues can see it fine.,IT
+LAB2-118,Missing salary supplement,"My July salary is missing the on-call supplement, roughly 2300 SEK. Payslip attached.",Finance
+LAB2-119,Water leak in kitchen,There is water pooling under the sink in the floor 2 kitchen. Getting worse.,Facilities
+LAB2-120,Access card not working,My access card stopped opening the lab door on floor 3. It works on the main entrance.,Facilities
+LAB2-121,Water leak in kitchen,There is water pooling under the sink in the floor 2 kitchen. Getting worse.,Facilities
+LAB2-122,New software install request,I need Adobe Illustrator installed on my work machine for a project starting next week. License is covered by the department.,IT
+LAB2-123,Invoice not paid,A supplier called saying invoice INV-19984 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-124,Second display dead after office move,"Since we moved offices the external display just stays black. Tried another cable, no change.",IT
+LAB2-125,Wrong cost center on order,Order EXP-5531 was booked to the wrong cost center. It should be 7740. Can this be corrected before month-end?,Finance
+LAB2-126,Light flickering in corridor,The fluorescent light outside room C310 flickers badly. It has been like this for two weeks.,Facilities
+LAB2-127,VPN keeps disconnecting,Working from home and the VPN drops every 20 minutes or so. Restarting helps briefly. Is there a known issue?,IT
+LAB2-128,Access card not working,My access card stopped opening the lab door on floor 3. It works on the main entrance.,Facilities
+LAB2-129,Screen flickering,"External monitor flickers constantly since we moved offices. Tried a different cable, no change.",IT
+LAB2-130,Wrong cost center on order,Order PO-90112 was booked to the wrong cost center. It should be 4410. Can this be corrected before month-end?,Finance
+LAB2-131,Shared drive missing,The department shared drive no longer appears in my file explorer. Colleagues can see it fine.,IT
+LAB2-132,Laptop will not start,My laptop shows a black screen when I press the power button. I have a deadline tomorrow. Please help.,IT
+LAB2-133,Travel expense claim,I submitted my travel expenses from the Stockholm conference three weeks ago and have heard nothing. Reference PO-90112.,Finance
+LAB2-134,Missing salary supplement,"My August salary is missing the on-call supplement, roughly 88 SEK. Payslip attached.",Finance
+LAB2-135,Invoice not paid,A supplier called saying invoice INV-20477 is overdue. Can you check its status? They are threatening late fees.,Finance
+LAB2-136,Missing salary supplement,"My June salary is missing the on-call supplement, roughly 2300 SEK. Payslip attached.",Finance
+LAB2-137,B217 shows nothing on the wall again,We have a seminar at ten and the box under the ceiling in B217 refuses to show anything on the wall.,Facilities
+LAB2-138,Water leak in kitchen,There is water pooling under the sink in the floor 2 kitchen. Getting worse.,Facilities
+LAB2-139,Project folder vanished,The folder where our whole group keeps its files is suddenly gone from my computer. Colleagues still see it.,IT
